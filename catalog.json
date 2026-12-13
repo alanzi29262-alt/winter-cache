@@ -1,5 +1,2506 @@
 {
-  "generated_at": 1797159794,
-  "count": 0,
-  "titles": []
+  "generated_at": 1797159976,
+  "count": 500,
+  "titles": [
+    {
+      "slug": "25-jigen-no-ririsa",
+      "name": "2.5-jigen no Ririsa",
+      "cover": "https://images.anime3rb.com/478363/143584.jpg"
+    },
+    {
+      "slug": "29-sai-dokushin-chuuken-boukensha-no-nichijou",
+      "name": "29-sai Dokushin Chuuken Boukensha no Nichijou",
+      "cover": "https://images.anime3rb.com/450187/154087.jpg"
+    },
+    {
+      "slug": "3-nen-z-gumi-ginpachi-sensei",
+      "name": "3-nen Z-gumi Ginpachi-sensei",
+      "cover": "https://images.anime3rb.com/426167/151547.jpg"
+    },
+    {
+      "slug": "a-rank-party-wo-ridatsu-shita-ore-wa-moto-oshiego-tachi-to-meikyuu-shinbu-wo-mezasu",
+      "name": "A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",
+      "cover": "https://images.anime3rb.com/321320/16860f2bf1e42c.jpg"
+    },
+    {
+      "slug": "a-rank-party-wo-ridatsu-shita-ore-wa-moto-oshiego-tachi-to-meikyuu-shinbu-wo-mezasu-party-tokushuu-clover",
+      "name": "A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.: Party Tokushuu! Clover",
+      "cover": "https://images.anime3rb.com/321321/16860f3b0b5b99.jpg"
+    },
+    {
+      "slug": "aharen-san-wa-hakarenai-season-2",
+      "name": "Aharen-san wa Hakarenai Season 2",
+      "cover": "https://images.anime3rb.com/317722/1685a0aa354d4a.jpg"
+    },
+    {
+      "slug": "aishiteru-game-wo-owarasetai",
+      "name": "Aishiteru Game wo Owarasetai",
+      "cover": "https://images.anime3rb.com/477080/155958.jpg"
+    },
+    {
+      "slug": "akane-banashi",
+      "name": "Akane-banashi",
+      "cover": "https://images.anime3rb.com/471614/155669.jpg"
+    },
+    {
+      "slug": "akuyaku-reijou-wa-ringoku-no-outaishi-ni-dekiai-sareru",
+      "name": "Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai sareru",
+      "cover": "https://images.anime3rb.com/450340/151284.jpg"
+    },
+    {
+      "slug": "alma-chan-wa-kazoku-ni-naritai",
+      "name": "Alma-chan wa Kazoku ni Naritai",
+      "cover": "https://images.anime3rb.com/420922/153644.jpg"
+    },
+    {
+      "slug": "ame-to-kimi-to",
+      "name": "Ame to Kimi to",
+      "cover": "https://images.anime3rb.com/386133/150512.jpg"
+    },
+    {
+      "slug": "ansatsusha-de-aru-ore-no-status-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-no-da-ga",
+      "name": "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga",
+      "cover": "https://images.anime3rb.com/426166/151118.jpg"
+    },
+    {
+      "slug": "ao-ashi-season-2",
+      "name": "Ao Ashi Season 2",
+      "cover": "https://images.anime3rb.com/544291/158726.jpg"
+    },
+    {
+      "slug": "ao-no-hako-season-2",
+      "name": "Ao no Hako Season 2",
+      "cover": "https://images.anime3rb.com/544289/160267.jpg"
+    },
+    {
+      "slug": "apocalypse-hotel",
+      "name": "Apocalypse Hotel",
+      "cover": "https://images.anime3rb.com/318477/1685b6d4d04816.jpg"
+    },
+    {
+      "slug": "arknights-rise-from-ember",
+      "name": "Arknights: Rise from Ember",
+      "cover": "https://images.anime3rb.com/527374/149462.jpg"
+    },
+    {
+      "slug": "arne-no-jikenbo",
+      "name": "Arne no Jikenbo",
+      "cover": "https://images.anime3rb.com/450188/154894.jpg"
+    },
+    {
+      "slug": "awajima-hyakkei",
+      "name": "Awajima Hyakkei",
+      "cover": "https://images.anime3rb.com/475024/156361.jpg"
+    },
+    {
+      "slug": "azur-lane-bisoku-zenshin-ni",
+      "name": "Azur Lane: Bisoku Zenshin! Ni!!",
+      "cover": "https://images.anime3rb.com/506019/158715.jpg"
+    },
+    {
+      "slug": "baan-otona-no-kyoukai",
+      "name": "Bâan: Otona no Kyoukai",
+      "cover": "https://images.anime3rb.com/422328/150911.jpg"
+    },
+    {
+      "slug": "bai-ri-cheng-wang",
+      "name": "Bai Ri Cheng Wang",
+      "cover": "https://images.anime3rb.com/505440/158621.jpg"
+    },
+    {
+      "slug": "baki-dou",
+      "name": "Baki-dou",
+      "cover": "https://images.anime3rb.com/473441/155148.jpg"
+    },
+    {
+      "slug": "baki-dou-part-2",
+      "name": "Baki-dou Part 2",
+      "cover": "https://images.anime3rb.com/501722/158240.jpg"
+    },
+    {
+      "slug": "bang-dream-ave-mujica",
+      "name": "BanG Dream! Ave Mujica",
+      "cover": "https://images.anime3rb.com/552812/148235.jpg"
+    },
+    {
+      "slug": "bang-dream-yumemita",
+      "name": "BanG Dream! Yume∞Mita",
+      "cover": "https://images.anime3rb.com/505936/158693.jpg"
+    },
+    {
+      "slug": "battle-spirits-re-zekkai-no-kuu",
+      "name": "Battle Spirits [Re]: Zekkai no Kuu",
+      "cover": "https://images.anime3rb.com/544729/159762.jpg"
+    },
+    {
+      "slug": "beastars-final-season-part-2",
+      "name": "Beastars Final Season Part 2",
+      "cover": "https://images.anime3rb.com/473536/155472.jpg"
+    },
+    {
+      "slug": "biao-ren-er",
+      "name": "Biao Ren Er",
+      "cover": "https://images.anime3rb.com/540577/151421.jpg"
+    },
+    {
+      "slug": "bishoujo-senshi-sailor-moon-cosmos-movie",
+      "name": "Bishoujo Senshi Sailor Moon Cosmos Movie",
+      "cover": "https://images.anime3rb.com/537817/133092.jpg"
+    },
+    {
+      "slug": "black-clover-2nd-season",
+      "name": "Black Clover 2nd Season",
+      "cover": "https://images.anime3rb.com/543355/160133.jpg"
+    },
+    {
+      "slug": "black-torch",
+      "name": "Black Torch",
+      "cover": "https://images.anime3rb.com/505943/158363.jpg"
+    },
+    {
+      "slug": "bleach-sennen-kessen-hen-kashin-tan",
+      "name": "Bleach: Sennen Kessen-hen - Kashin-tan",
+      "cover": "https://images.anime3rb.com/514289/158595.jpg"
+    },
+    {
+      "slug": "blue-archive-the-animation",
+      "name": "Blue Archive the Animation",
+      "cover": "https://images.anime3rb.com/552943/140995.jpg"
+    },
+    {
+      "slug": "blue-seed",
+      "name": "Blue Seed",
+      "cover": "https://images.anime3rb.com/466327/117019.jpg"
+    },
+    {
+      "slug": "blue-seed-15",
+      "name": "Blue Seed 1.5",
+      "cover": "https://images.anime3rb.com/466329/26709.jpg"
+    },
+    {
+      "slug": "blue-seed-2",
+      "name": "Blue Seed 2",
+      "cover": "https://images.anime3rb.com/466330/2871.jpg"
+    },
+    {
+      "slug": "blue-seed-omake",
+      "name": "Blue Seed Omake",
+      "cover": "https://images.anime3rb.com/466328/6211.jpg"
+    },
+    {
+      "slug": "boku-no-hero-academia-final-season",
+      "name": "Boku no Hero Academia: Final Season",
+      "cover": "https://images.anime3rb.com/419855/151055.jpg"
+    },
+    {
+      "slug": "boku-no-hero-academia-i-am-a-hero-too",
+      "name": "Boku no Hero Academia: I Am a Hero Too",
+      "cover": "https://images.anime3rb.com/522792/159346.jpg"
+    },
+    {
+      "slug": "boku-no-hero-academia-more",
+      "name": "Boku no Hero Academia: More",
+      "cover": "https://images.anime3rb.com/484032/156615.jpg"
+    },
+    {
+      "slug": "buchigire-reijou-wa-houfuku-wo-chikaimashita-madousho-no-chikara-de-sokoku-wo-tatakitsubushimasu",
+      "name": "Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu",
+      "cover": "https://images.anime3rb.com/506412/157170.jpg"
+    },
+    {
+      "slug": "bukiyou-na-senpai",
+      "name": "Bukiyou na Senpai.",
+      "cover": "https://images.anime3rb.com/423434/152233.jpg"
+    },
+    {
+      "slug": "bungou-stray-dogs-wan-2",
+      "name": "Bungou Stray Dogs Wan! 2",
+      "cover": "https://images.anime3rb.com/505937/157071.jpg"
+    },
+    {
+      "slug": "busamen-gachi-fighter",
+      "name": "Busamen Gachi Fighter",
+      "cover": "https://images.anime3rb.com/386628/150515.jpg"
+    },
+    {
+      "slug": "captain-tsubasa-road-to-2002",
+      "name": "Captain Tsubasa: Road to 2002",
+      "cover": "https://images.anime3rb.com/409395/75526.jpg"
+    },
+    {
+      "slug": "chainsaw-man-movie-reze-hen",
+      "name": "Chainsaw Man Movie: Reze-hen",
+      "cover": "https://images.anime3rb.com/417522/150638.jpg"
+    },
+    {
+      "slug": "chainsaw-man-recap",
+      "name": "Chainsaw Man Recap",
+      "cover": "https://images.anime3rb.com/417521/151717.jpg"
+    },
+    {
+      "slug": "champignon-no-majo",
+      "name": "Champignon no Majo",
+      "cover": "https://images.anime3rb.com/450189/152613.jpg"
+    },
+    {
+      "slug": "chanto-suenai-kyuuketsuki-chan",
+      "name": "Chanto Suenai Kyuuketsuki-chan",
+      "cover": "https://images.anime3rb.com/429239/151887.jpg"
+    },
+    {
+      "slug": "chichi-wa-eiyuu-haha-wa-seirei-musume-no-watashi-wa-tenseisha",
+      "name": "Chichi wa Eiyuu, Haha wa Seirei, Musume no Watashi wa Tenseisha.",
+      "cover": "https://images.anime3rb.com/424726/151799.jpg"
+    },
+    {
+      "slug": "chitose-kun-wa-ramune-bin-no-naka",
+      "name": "Chitose-kun wa Ramune Bin no Naka",
+      "cover": "https://images.anime3rb.com/471049/151233.jpg"
+    },
+    {
+      "slug": "chitose-kun-wa-ramune-bin-no-naka-part-2",
+      "name": "Chitose-kun wa Ramune Bin no Naka Part 2",
+      "cover": "https://images.anime3rb.com/548021/159669.jpg"
+    },
+    {
+      "slug": "chou-kaguya-hime",
+      "name": "Chou Kaguya-hime!",
+      "cover": "https://images.anime3rb.com/442429/154878.jpg"
+    },
+    {
+      "slug": "choujun-choujou-senpai",
+      "name": "Choujun! Choujou-senpai",
+      "cover": "https://images.anime3rb.com/544730/160335.jpg"
+    },
+    {
+      "slug": "circlet-princess",
+      "name": "Circlet Princess",
+      "cover": "https://images.anime3rb.com/316469/1685819668f53e.jpg"
+    },
+    {
+      "slug": "city-the-animation",
+      "name": "City The Animation",
+      "cover": "https://images.anime3rb.com/390058/145678.jpg"
+    },
+    {
+      "slug": "class-de-2-banme-ni-kawaii-onnanoko-to-tomodachi-ni-natta",
+      "name": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+      "cover": "https://images.anime3rb.com/474232/155713.jpg"
+    },
+    {
+      "slug": "classicstars",
+      "name": "Classic★Stars",
+      "cover": "https://images.anime3rb.com/321318/16860f1fddcdd8.jpg"
+    },
+    {
+      "slug": "clevatess-ii-majuu-no-ou-to-itsuwari-no-yuusha-denshou",
+      "name": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
+      "cover": "https://images.anime3rb.com/507078/157105.jpg"
+    },
+    {
+      "slug": "clevatess-majuu-no-ou-to-akago-to-shikabane-no-yuusha",
+      "name": "Clevatess: Majuu no Ou to Akago to Shikabane no Yuusha",
+      "cover": "https://images.anime3rb.com/385141/150593.jpg"
+    },
+    {
+      "slug": "compass-20-sentou-setsuri-kaiseki-system",
+      "name": "#Compass 2.0: Sentou Setsuri Kaiseki System",
+      "cover": "https://images.anime3rb.com/317720/1685a0926b14f5.jpg"
+    },
+    {
+      "slug": "cyberpunk-edgerunners-2",
+      "name": "Cyberpunk: Edgerunners 2",
+      "cover": "https://images.anime3rb.com/550372/160542.jpg"
+    },
+    {
+      "slug": "da-wang-rao-ming",
+      "name": "Da Wang Rao Ming",
+      "cover": "https://images.anime3rb.com/470480/153842.jpg"
+    },
+    {
+      "slug": "da-wang-rao-ming-2",
+      "name": "Da Wang Rao Ming 2",
+      "cover": "https://images.anime3rb.com/557034/126734.jpg"
+    },
+    {
+      "slug": "dandadan-2nd-season",
+      "name": "Dandadan 2nd Season",
+      "cover": "https://images.anime3rb.com/324512/16866cec852a2b.jpg"
+    },
+    {
+      "slug": "dandelion",
+      "name": "Dandelion",
+      "cover": "https://images.anime3rb.com/522067/156332.jpg"
+    },
+    {
+      "slug": "dark-machine-the-animation",
+      "name": "Dark Machine: The Animation",
+      "cover": "https://images.anime3rb.com/548022/153763.jpg"
+    },
+    {
+      "slug": "dark-moon-tsuki-no-saidan",
+      "name": "Dark Moon: Tsuki no Saidan",
+      "cover": "https://images.anime3rb.com/450597/154695.jpg"
+    },
+    {
+      "slug": "darwin-jihen",
+      "name": "Darwin Jihen",
+      "cover": "https://images.anime3rb.com/449992/152829.jpg"
+    },
+    {
+      "slug": "dead-account",
+      "name": "Dead Account",
+      "cover": "https://images.anime3rb.com/450595/154192.jpg"
+    },
+    {
+      "slug": "debu-to-love-to-ayamachi-to",
+      "name": "Debu to Love to Ayamachi to!",
+      "cover": "https://images.anime3rb.com/426168/151736.jpg"
+    },
+    {
+      "slug": "dekin-no-mogura",
+      "name": "Dekin no Mogura",
+      "cover": "https://images.anime3rb.com/386630/149311.jpg"
+    },
+    {
+      "slug": "demons-crest",
+      "name": "Demons' Crest",
+      "cover": "https://images.anime3rb.com/556480/158889.jpg"
+    },
+    {
+      "slug": "devil-may-cry-2025-season-2",
+      "name": "Devil May Cry (2025) Season 2",
+      "cover": "https://images.anime3rb.com/488700/01KRTMSSGH1AYAS6VFN0JG02PV.jpg"
+    },
+    {
+      "slug": "devilman",
+      "name": "Devilman",
+      "cover": "https://images.anime3rb.com/321316/16860f152890cf.jpg"
+    },
+    {
+      "slug": "diamond-no-ace-act-ii-second-season",
+      "name": "Diamond no Ace: Act II Second Season",
+      "cover": "https://images.anime3rb.com/503582/154245.jpg"
+    },
+    {
+      "slug": "diamond-no-ace-act-ii-second-season-part-2",
+      "name": "Diamond no Ace: Act II Second Season Part 2",
+      "cover": "https://images.anime3rb.com/547104/159929.jpg"
+    },
+    {
+      "slug": "digimon-beatbreak",
+      "name": "Digimon Beatbreak",
+      "cover": "https://images.anime3rb.com/451219/151242.jpg"
+    },
+    {
+      "slug": "disney-twisted-wonderland-the-animation-episode-of-heartslabyul",
+      "name": "Disney Twisted-Wonderland The Animation: Episode of Heartslabyul",
+      "cover": "https://images.anime3rb.com/423133/151301.jpg"
+    },
+    {
+      "slug": "dogulwang",
+      "name": "Dogulwang",
+      "cover": "https://images.anime3rb.com/507152/158471.jpg"
+    },
+    {
+      "slug": "dorohedoro-season-2",
+      "name": "Dorohedoro Season 2",
+      "cover": "https://images.anime3rb.com/471503/155354.jpg"
+    },
+    {
+      "slug": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
+      "name": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+      "cover": "https://images.anime3rb.com/544556/160033.jpg"
+    },
+    {
+      "slug": "douse-koishite-shimaunda-2nd-season",
+      "name": "Douse, Koishite Shimaunda. 2nd Season",
+      "cover": "https://images.anime3rb.com/450338/153719.jpg"
+    },
+    {
+      "slug": "dr-stone-science-future-part-2",
+      "name": "Dr. Stone: Science Future Part 2",
+      "cover": "https://images.anime3rb.com/333418/168761426b7d93.jpg"
+    },
+    {
+      "slug": "dr-stone-science-future-part-3",
+      "name": "Dr. Stone: Science Future Part 3",
+      "cover": "https://images.anime3rb.com/471609/155779.jpg"
+    },
+    {
+      "slug": "dragon-ball-super-beerus",
+      "name": "Dragon Ball Super: Beerus",
+      "cover": "https://images.anime3rb.com/547105/159991.jpg"
+    },
+    {
+      "slug": "dragon-quest-yuusha-abel-densetsu",
+      "name": "Dragon Quest: Yuusha Abel Densetsu",
+      "cover": "https://images.anime3rb.com/524944/114210.jpg"
+    },
+    {
+      "slug": "duel-masters-lost-tsuioku-no-suishou",
+      "name": "Duel Masters LOST: Tsuioku no Suishou",
+      "cover": "https://images.anime3rb.com/409393/150099.jpg"
+    },
+    {
+      "slug": "edomae-elf",
+      "name": "Edomae Elf",
+      "cover": "https://images.anime3rb.com/517677/133777.jpg"
+    },
+    {
+      "slug": "egao-no-taenai-shokuba-desu",
+      "name": "Egao no Taenai Shokuba desu.",
+      "cover": "https://images.anime3rb.com/429843/151874.jpg"
+    },
+    {
+      "slug": "enen-no-shouboutai-san-no-shou-part-2",
+      "name": "Enen no Shouboutai: San no Shou Part 2",
+      "cover": "https://images.anime3rb.com/437025/152472.jpg"
+    },
+    {
+      "slug": "eris-no-seihai",
+      "name": "Eris no Seihai",
+      "cover": "https://images.anime3rb.com/450183/154931.jpg"
+    },
+    {
+      "slug": "fangkai-nage-nuwu",
+      "name": "Fangkai Nage Nuwu",
+      "cover": "https://images.anime3rb.com/471423/153536.jpg"
+    },
+    {
+      "slug": "fool-night",
+      "name": "Fool Night",
+      "cover": "https://images.anime3rb.com/562752/160885.jpg"
+    },
+    {
+      "slug": "fujimoto-tatsuki-17-26",
+      "name": "Fujimoto Tatsuki 17-26",
+      "cover": "https://images.anime3rb.com/518118/151837.jpg"
+    },
+    {
+      "slug": "fumetsu-no-anata-e-season-3",
+      "name": "Fumetsu no Anata e Season 3",
+      "cover": "https://images.anime3rb.com/451218/152364.jpg"
+    },
+    {
+      "slug": "fumoon",
+      "name": "Fumoon",
+      "cover": "https://images.anime3rb.com/466551/147713.jpg"
+    },
+    {
+      "slug": "fureru",
+      "name": "Fureru.",
+      "cover": "https://images.anime3rb.com/439807/150090.jpg"
+    },
+    {
+      "slug": "futari-solo-camp",
+      "name": "Futari Solo Camp",
+      "cover": "https://images.anime3rb.com/423435/150649.jpg"
+    },
+    {
+      "slug": "futoku-no-guild",
+      "name": "Futoku no Guild",
+      "cover": "https://images.anime3rb.com/408809/128718.jpg"
+    },
+    {
+      "slug": "futsutsuka-na-akujo-dewa-gozaimasu-ga-suuguu-chouso-torikae-den",
+      "name": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den",
+      "cover": "https://images.anime3rb.com/508983/158341.jpg"
+    },
+    {
+      "slug": "fx-senshi-kurumi-chan",
+      "name": "FX Senshi Kurumi-chan",
+      "cover": "https://images.anime3rb.com/543174/160253.jpg"
+    },
+    {
+      "slug": "gachiakuta",
+      "name": "Gachiakuta",
+      "cover": "https://images.anime3rb.com/332201/16873e12fafb4b.jpg"
+    },
+    {
+      "slug": "gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii",
+      "name": "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",
+      "cover": "https://images.anime3rb.com/505942/157046.jpg"
+    },
+    {
+      "slug": "game-center-shoujo-to-ibunka-kouryuu",
+      "name": "Game Center Shoujo to Ibunka Kouryuu",
+      "cover": "https://images.anime3rb.com/390061/149719.jpg"
+    },
+    {
+      "slug": "ganglion",
+      "name": "Ganglion",
+      "cover": "https://images.anime3rb.com/521394/151768.jpg"
+    },
+    {
+      "slug": "ghost-concert-missing-songs",
+      "name": "Ghost Concert: Missing Songs",
+      "cover": "https://images.anime3rb.com/473440/155658.jpg"
+    },
+    {
+      "slug": "ginga-tokkyuu-milkysubway-movie-kakueki-teisha-gekijou-yuki",
+      "name": "Ginga Tokkyuu Milky☆Subway Movie: Kakueki Teisha Gekijou Yuki",
+      "cover": "https://images.anime3rb.com/498630/155303.jpg"
+    },
+    {
+      "slug": "gintama-movie-3-yoshiwara-daienjou",
+      "name": "Gintama Movie 3: Yoshiwara Daienjou",
+      "cover": "https://images.anime3rb.com/530323/154487.jpg"
+    },
+    {
+      "slug": "girls-panzer-saishuushou-part-1",
+      "name": "Girls & Panzer: Saishuushou Part 1",
+      "cover": "https://images.anime3rb.com/316877/16858acc80f333.jpg"
+    },
+    {
+      "slug": "girls-panzer-saishuushou-part-2",
+      "name": "Girls & Panzer: Saishuushou Part 2",
+      "cover": "https://images.anime3rb.com/316878/16858acef792ed.jpg"
+    },
+    {
+      "slug": "girls-panzer-saishuushou-part-3",
+      "name": "Girls & Panzer: Saishuushou Part 3",
+      "cover": "https://images.anime3rb.com/316879/16858acf7427c1.jpg"
+    },
+    {
+      "slug": "girls-panzer-saishuushou-part-4",
+      "name": "Girls & Panzer: Saishuushou Part 4",
+      "cover": "https://images.anime3rb.com/316995/1685909aa874d2.jpg"
+    },
+    {
+      "slug": "gnosia",
+      "name": "Gnosia",
+      "cover": "https://images.anime3rb.com/450593/152352.jpg"
+    },
+    {
+      "slug": "gokinjo-monogatari",
+      "name": "Gokinjo Monogatari",
+      "cover": "https://images.anime3rb.com/397676/18195.jpg"
+    },
+    {
+      "slug": "golden-kamuy-saishuushou",
+      "name": "Golden Kamuy: Saishuushou",
+      "cover": "https://images.anime3rb.com/449991/154763.jpg"
+    },
+    {
+      "slug": "gorilla-no-kami-kara-kago-sareta-reijou-wa-ouritsu-kishidan-de-kawaigarareru",
+      "name": "Gorilla no Kami kara Kago sareta Reijou wa Ouritsu Kishidan de Kawaigarareru",
+      "cover": "https://images.anime3rb.com/316881/16858b381ab62b.jpg"
+    },
+    {
+      "slug": "goukon-ni-ittara-onna-ga-inakatta-hanashi",
+      "name": "Goukon ni Ittara Onna ga Inakatta Hanashi",
+      "cover": "https://images.anime3rb.com/401483/145156.jpg"
+    },
+    {
+      "slug": "goumon-baito-kun-no-nichijou",
+      "name": "Goumon Baito-kun no Nichijou",
+      "cover": "https://images.anime3rb.com/450343/153380.jpg"
+    },
+    {
+      "slug": "grancrest-senki",
+      "name": "Grancrest Senki",
+      "cover": "https://images.anime3rb.com/477846/89883.jpg"
+    },
+    {
+      "slug": "grand-blue-season-2",
+      "name": "Grand Blue Season 2",
+      "cover": "https://images.anime3rb.com/387147/150583.jpg"
+    },
+    {
+      "slug": "grand-blue-season-3",
+      "name": "Grand Blue Season 3",
+      "cover": "https://images.anime3rb.com/506414/158194.jpg"
+    },
+    {
+      "slug": "grow-up-show-himawari-no-circus-dan",
+      "name": "Grow Up Show: Himawari no Circus-dan",
+      "cover": "https://images.anime3rb.com/508575/158716.jpg"
+    },
+    {
+      "slug": "guimi-zhi-zhu-old-neils-mysticism-class",
+      "name": "Guimi Zhi Zhu: Old Neil's Mysticism Class",
+      "cover": "https://images.anime3rb.com/502228/01KVYX2CS4VNJYQA4EWEZQAS8C.png"
+    },
+    {
+      "slug": "guimi-zhi-zhu-q-ban-xiao-juchang",
+      "name": "Guimi Zhi Zhu: Q Ban Xiao Juchang",
+      "cover": "https://images.anime3rb.com/502227/158680.jpg"
+    },
+    {
+      "slug": "guimi-zhi-zhu-tebie-pian-liewu",
+      "name": "Guimi Zhi Zhu Tebie Pian: Liewu",
+      "cover": "https://images.anime3rb.com/502164/151543.jpg"
+    },
+    {
+      "slug": "guimi-zhi-zhu-xiaochou-pian",
+      "name": "Guimi Zhi Zhu: Xiaochou Pian",
+      "cover": "https://images.anime3rb.com/320571/1685fa28973c65.jpg"
+    },
+    {
+      "slug": "haibara-kun-no-tsuyokute-seishun-new-game",
+      "name": "Haibara-kun no Tsuyokute Seishun New Game",
+      "cover": "https://images.anime3rb.com/472380/156048.jpg"
+    },
+    {
+      "slug": "haite-kudasai-takamine-san",
+      "name": "Haite Kudasai, Takamine-san",
+      "cover": "https://images.anime3rb.com/524890/148809.jpg"
+    },
+    {
+      "slug": "hakugei-densetsu",
+      "name": "Hakugei Densetsu",
+      "cover": "https://images.anime3rb.com/479334/92985.jpg"
+    },
+    {
+      "slug": "hanaori-san-wa-tensei-shitemo-kenka-ga-shitai",
+      "name": "Hanaori-san wa Tensei shitemo Kenka ga Shitai",
+      "cover": "https://images.anime3rb.com/508574/156331.jpg"
+    },
+    {
+      "slug": "hanazakari-no-kimitachi-e",
+      "name": "Hanazakari no Kimitachi e",
+      "cover": "https://images.anime3rb.com/450344/152041.jpg"
+    },
+    {
+      "slug": "hanazakari-no-kimitachi-e-2nd-season",
+      "name": "Hanazakari no Kimitachi e 2nd Season",
+      "cover": "https://images.anime3rb.com/504709/158523.jpg"
+    },
+    {
+      "slug": "hanma-baki-vs-kengan-ashura",
+      "name": "Hanma Baki vs. Kengan Ashura",
+      "cover": "https://images.anime3rb.com/509916/142881.jpg"
+    },
+    {
+      "slug": "hateshinaki-scarlet",
+      "name": "Hateshinaki Scarlet",
+      "cover": "https://images.anime3rb.com/498631/150871.jpg"
+    },
+    {
+      "slug": "hell-mode-yarikomizuki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru",
+      "name": "Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru",
+      "cover": "https://images.anime3rb.com/541796/152479.jpg"
+    },
+    {
+      "slug": "hell-mode-yarikomizuki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru-2nd-season",
+      "name": "Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season",
+      "cover": "https://images.anime3rb.com/542282/156314.jpg"
+    },
+    {
+      "slug": "hello-sandybell",
+      "name": "Hello! Sandybell",
+      "cover": "https://images.anime3rb.com/322949/16863e6bee4e69.jpg"
+    },
+    {
+      "slug": "heroine-seijo-iie-all-works-maid-desu-hokori",
+      "name": "Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",
+      "cover": "https://images.anime3rb.com/502165/158290.jpg"
+    },
+    {
+      "slug": "hibi-wa-sugiredo-meshi-umashi",
+      "name": "Hibi wa Sugiredo Meshi Umashi",
+      "cover": "https://images.anime3rb.com/321319/16860f2635cc3f.jpg"
+    },
+    {
+      "slug": "hidarikiki-no-eren",
+      "name": "Hidarikiki no Eren",
+      "cover": "https://images.anime3rb.com/474233/156388.jpg"
+    },
+    {
+      "slug": "hikaru-ga-shinda-natsu",
+      "name": "Hikaru ga Shinda Natsu",
+      "cover": "https://images.anime3rb.com/389241/148614.jpg"
+    },
+    {
+      "slug": "hikuidori-ushuu-boro-tobi-gumi",
+      "name": "Hikuidori: Ushuu Boro Tobi-gumi",
+      "cover": "https://images.anime3rb.com/451217/151615.jpg"
+    },
+    {
+      "slug": "himekishi-wa-barbaroi-no-yome",
+      "name": "Himekishi wa Barbaroi no Yome",
+      "cover": "https://images.anime3rb.com/475025/155022.jpg"
+    },
+    {
+      "slug": "himesama-goumon-no-jikan-desu-2nd-season",
+      "name": "Himesama \"Goumon\" no Jikan desu 2nd Season",
+      "cover": "https://images.anime3rb.com/450337/153326.jpg"
+    },
+    {
+      "slug": "hitoribocchi-no-isekai-kouryaku",
+      "name": "Hitoribocchi no Isekai Kouryaku",
+      "cover": "https://images.anime3rb.com/457686/145320.jpg"
+    },
+    {
+      "slug": "hokuto-no-ken-fist-of-the-north-star",
+      "name": "Hokuto no Ken: Fist of the North Star",
+      "cover": "https://images.anime3rb.com/475453/156641.jpg"
+    },
+    {
+      "slug": "honzuki-no-gekokujou-shisho-ni-naru-tame-ni-wa-shudan-wo-erandeiraremasen-ryoushu-no-youjo",
+      "name": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Ryoushu no Youjo",
+      "cover": "https://images.anime3rb.com/471613/155054.jpg"
+    },
+    {
+      "slug": "hotaru-no-yomeiri",
+      "name": "Hotaru no Yomeiri",
+      "cover": "https://images.anime3rb.com/546181/159893.jpg"
+    },
+    {
+      "slug": "hotel-inhumans",
+      "name": "Hotel Inhumans",
+      "cover": "https://images.anime3rb.com/390057/150443.jpg"
+    },
+    {
+      "slug": "hotel-inhumans-2nd-season",
+      "name": "Hotel Inhumans 2nd Season",
+      "cover": "https://images.anime3rb.com/544295/159928.jpg"
+    },
+    {
+      "slug": "hyakuemu",
+      "name": "Hyakuemu.",
+      "cover": "https://images.anime3rb.com/430416/151080.jpg"
+    },
+    {
+      "slug": "hyouken-no-majutsushi-ga-sekai-wo-suberu-ii",
+      "name": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+      "cover": "https://images.anime3rb.com/545474/159644.jpg"
+    },
+    {
+      "slug": "idol-densetsu-eriko",
+      "name": "Idol Densetsu Eriko",
+      "cover": "https://images.anime3rb.com/338649/1687db4c9cff58.jpg"
+    },
+    {
+      "slug": "ikoku-nikki",
+      "name": "Ikoku Nikki",
+      "cover": "https://images.anime3rb.com/450341/154233.jpg"
+    },
+    {
+      "slug": "isekai-de-cheat-skill-wo-te-ni-shita-ore-wa-genjitsu-sekai-wo-mo-musou-suru-level-up-wa-jinsei-wo-kaeta-tv-special",
+      "name": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special)",
+      "cover": "https://images.anime3rb.com/471617/155201.jpg"
+    },
+    {
+      "slug": "isekai-mokushiroku-mynoghra-hametsu-no-bunmei-de-hajimeru-sekai-seifuku",
+      "name": "Isekai Mokushiroku Mynoghra: Hametsu no Bunmei de Hajimeru Sekai Seifuku",
+      "cover": "https://images.anime3rb.com/390060/150383.jpg"
+    },
+    {
+      "slug": "isekai-quartet-3",
+      "name": "Isekai Quartet 3",
+      "cover": "https://images.anime3rb.com/426171/152103.jpg"
+    },
+    {
+      "slug": "ishura-2nd-season",
+      "name": "Ishura 2nd Season",
+      "cover": "https://images.anime3rb.com/408258/146979.jpg"
+    },
+    {
+      "slug": "iwamoto-senpai-no-suisen",
+      "name": "Iwamoto-senpai no Suisen",
+      "cover": "https://images.anime3rb.com/505944/158450.jpg"
+    },
+    {
+      "slug": "jibaku-shounen-hanako-kun-2-part-2",
+      "name": "Jibaku Shounen Hanako-kun 2 Part 2",
+      "cover": "https://images.anime3rb.com/386632/150617.jpg"
+    },
+    {
+      "slug": "jidou-hanbaiki-ni-umarekawatta-ore-wa-meikyuu-wo-samayou-2nd-season",
+      "name": "Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou 2nd Season",
+      "cover": "https://images.anime3rb.com/385142/150516.jpg"
+    },
+    {
+      "slug": "jidou-hanbaiki-ni-umarekawatta-ore-wa-meikyuu-wo-samayou-3rd-season",
+      "name": "Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou 3rd Season",
+      "cover": "https://images.anime3rb.com/471604/156029.jpg"
+    },
+    {
+      "slug": "jigoku-sensei-nube-2025",
+      "name": "Jigoku Sensei Nube (2025)",
+      "cover": "https://images.anime3rb.com/404812/148197.jpg"
+    },
+    {
+      "slug": "jigokuraku-2nd-season",
+      "name": "Jigokuraku 2nd Season",
+      "cover": "https://images.anime3rb.com/437024/154456.jpg"
+    },
+    {
+      "slug": "jingai-kyoushitsu-no-ningengirai-kyoushi",
+      "name": "Jingai Kyoushitsu no Ningengirai Kyoushi",
+      "cover": "https://images.anime3rb.com/450594/154934.jpg"
+    },
+    {
+      "slug": "jishou-akuyaku-reijou-na-konyakusha-no-kansatsu-kiroku",
+      "name": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
+      "cover": "https://images.anime3rb.com/472378/153376.jpg"
+    },
+    {
+      "slug": "jujutsu-kaisen-kaigyokugyokusetsu",
+      "name": "Jujutsu Kaisen: Kaigyoku/Gyokusetsu",
+      "cover": "https://images.anime3rb.com/426173/147023.jpg"
+    },
+    {
+      "slug": "jujutsu-kaisen-shimetsu-kaiyuu-zenpen",
+      "name": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+      "cover": "https://images.anime3rb.com/465574/154920.jpg"
+    },
+    {
+      "slug": "juuou-mujin-dandivine",
+      "name": "Juuou Mujin Dandivine",
+      "cover": "https://images.anime3rb.com/545212/160013.jpg"
+    },
+    {
+      "slug": "kabushikigaisha-magi-lumiere-2nd-season",
+      "name": "Kabushikigaisha Magi-Lumière 2nd Season",
+      "cover": "https://images.anime3rb.com/505775/156186.jpg"
+    },
+    {
+      "slug": "kaijuu-8-gou-2nd-season",
+      "name": "Kaijuu 8-gou 2nd Season",
+      "cover": "https://images.anime3rb.com/351923/1687bbef8e562e.jpg"
+    },
+    {
+      "slug": "kaijuu-8-gou-hoshina-no-kyuujitsu",
+      "name": "Kaijuu 8-gou: Hoshina no Kyuujitsu",
+      "cover": "https://images.anime3rb.com/326582/1686a990d6d7d7.jpg"
+    },
+    {
+      "slug": "kaijuu-8-gou-movie",
+      "name": "Kaijuu 8-gou Movie",
+      "cover": "https://images.anime3rb.com/332202/16873e5c6e1e3f.jpg"
+    },
+    {
+      "slug": "kakkou-no-iinazuke-season-2",
+      "name": "Kakkou no Iinazuke Season 2",
+      "cover": "https://images.anime3rb.com/387632/150517.jpg"
+    },
+    {
+      "slug": "kakuriyo-no-yadomeshi-ni",
+      "name": "Kakuriyo no Yadomeshi Ni",
+      "cover": "https://images.anime3rb.com/422327/151364.jpg"
+    },
+    {
+      "slug": "kami-no-niwatsuki-kusunoki-tei",
+      "name": "Kami no Niwatsuki Kusunoki-tei",
+      "cover": "https://images.anime3rb.com/472911/156105.jpg"
+    },
+    {
+      "slug": "kami-no-shizuku",
+      "name": "Kami no Shizuku",
+      "cover": "https://images.anime3rb.com/475485/155698.jpg"
+    },
+    {
+      "slug": "kamitsubaki-shi-kensetsuchuu",
+      "name": "Kamitsubaki-shi Kensetsuchuu.",
+      "cover": "https://images.anime3rb.com/388344/148714.jpg"
+    },
+    {
+      "slug": "kamitsubaki-shi-kensetsuchuu-witchling-zenpen",
+      "name": "Kamitsubaki-shi Kensetsuchuu.: Witchling - Zenpen",
+      "cover": "https://images.anime3rb.com/388345/150872.jpg"
+    },
+    {
+      "slug": "kanan-sama-wa-akumade-choroi",
+      "name": "Kanan-sama wa Akumade Choroi",
+      "cover": "https://images.anime3rb.com/472910/154996.jpg"
+    },
+    {
+      "slug": "kanata-kara",
+      "name": "Kanata kara",
+      "cover": "https://images.anime3rb.com/544290/159816.jpg"
+    },
+    {
+      "slug": "kanojo-okarishimasu-4th-season",
+      "name": "Kanojo, Okarishimasu 4th Season",
+      "cover": "https://images.anime3rb.com/385143/150808.jpg"
+    },
+    {
+      "slug": "kanojo-okarishimasu-5th-season",
+      "name": "Kanojo, Okarishimasu 5th Season",
+      "cover": "https://images.anime3rb.com/474657/156075.jpg"
+    },
+    {
+      "slug": "kao-ni-denai-kashiwada-san-to-kao-ni-deru-oota-kun",
+      "name": "Kao ni Denai Kashiwada-san to Kao ni Deru Oota-kun",
+      "cover": "https://images.anime3rb.com/424128/151886.jpg"
+    },
+    {
+      "slug": "kaoru-hana-wa-rin-to-saku",
+      "name": "Kaoru Hana wa Rin to Saku",
+      "cover": "https://images.anime3rb.com/389671/150433.jpg"
+    },
+    {
+      "slug": "karaoke-iko",
+      "name": "Karaoke Iko!",
+      "cover": "https://images.anime3rb.com/388043/150665.jpg"
+    },
+    {
+      "slug": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu",
+      "name": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+      "cover": "https://images.anime3rb.com/543761/159735.jpg"
+    },
+    {
+      "slug": "katainaka-no-ossan-kensei-ni-naru-ii",
+      "name": "Katainaka no Ossan, Kensei ni Naru II",
+      "cover": "https://images.anime3rb.com/507080/157173.jpg"
+    },
+    {
+      "slug": "kaya-chan-wa-kowakunai",
+      "name": "Kaya-chan wa Kowakunai",
+      "cover": "https://images.anime3rb.com/450348/153705.jpg"
+    },
+    {
+      "slug": "kekkon-yubiwa-monogatari",
+      "name": "Kekkon Yubiwa Monogatari",
+      "cover": "https://images.anime3rb.com/433582/139991.jpg"
+    },
+    {
+      "slug": "kekkon-yubiwa-monogatari-ii",
+      "name": "Kekkon Yubiwa Monogatari II",
+      "cover": "https://images.anime3rb.com/433383/151722.jpg"
+    },
+    {
+      "slug": "kengan-ashura-season-2-part-2",
+      "name": "Kengan Ashura Season 2 Part 2",
+      "cover": "https://images.anime3rb.com/457687/144400.jpg"
+    },
+    {
+      "slug": "keroro-gunsou",
+      "name": "Keroro Gunsou☆",
+      "cover": "https://images.anime3rb.com/543177/160110.jpg"
+    },
+    {
+      "slug": "kidou-senshi-gundam-gquuuuuux",
+      "name": "Kidou Senshi Gundam: GQuuuuuuX",
+      "cover": "https://images.anime3rb.com/318140/1685ad5f09f91b.jpg"
+    },
+    {
+      "slug": "kikaijikake-no-marie",
+      "name": "Kikaijikake no Marie",
+      "cover": "https://images.anime3rb.com/424725/151138.jpg"
+    },
+    {
+      "slug": "kikansha-no-mahou-wa-tokubetsu-desu-2nd-season",
+      "name": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "cover": "https://images.anime3rb.com/545213/160052.jpg"
+    },
+    {
+      "slug": "kill-ao",
+      "name": "Kill Ao",
+      "cover": "https://images.anime3rb.com/475873/156600.jpg"
+    },
+    {
+      "slug": "kimetsu-no-yaiba-movie-1-mugenjou-hen-akaza-sairai",
+      "name": "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai",
+      "cover": "https://images.anime3rb.com/515828/148216.jpg"
+    },
+    {
+      "slug": "kimi-no-koto-ga-daidaidaidaidaisuki-na-100-nin-no-kanojo-3rd-season",
+      "name": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season",
+      "cover": "https://images.anime3rb.com/506016/157174.jpg"
+    },
+    {
+      "slug": "kimi-to-boku-no-saigo-no-senjou-aruiwa-sekai-ga-hajimaru-seisen-season-ii",
+      "name": "Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",
+      "cover": "https://images.anime3rb.com/319526/1685d6fdff0627.jpg"
+    },
+    {
+      "slug": "kimi-to-koete-koi-ni-naru",
+      "name": "Kimi to Koete Koi ni Naru",
+      "cover": "https://images.anime3rb.com/430417/153334.jpg"
+    },
+    {
+      "slug": "kimi-wo-aisuru-ki-wa-nai-to-itta-jiki-koushaku-sama-ga-nazeka-dekiai-shitekimasu",
+      "name": "\"Kimi wo Aisuru Ki wa Nai\" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",
+      "cover": "https://images.anime3rb.com/505948/158710.jpg"
+    },
+    {
+      "slug": "kingdom-6th-season",
+      "name": "Kingdom 6th Season",
+      "cover": "https://images.anime3rb.com/394949/151476.jpg"
+    },
+    {
+      "slug": "kingyo-chuuihou",
+      "name": "Kingyo Chuuihou!",
+      "cover": "https://images.anime3rb.com/405771/26657.jpg"
+    },
+    {
+      "slug": "kingyo-chuuihou-movie",
+      "name": "Kingyo Chuuihou! (Movie)",
+      "cover": "https://images.anime3rb.com/405772/104412.jpg"
+    },
+    {
+      "slug": "kirei-ni-shitemoraemasu-ka",
+      "name": "Kirei ni Shitemoraemasu ka.",
+      "cover": "https://images.anime3rb.com/492904/154234.jpg"
+    },
+    {
+      "slug": "kizoku-tensei-megumareta-umare-kara-saikyou-no-chikara-wo-eru",
+      "name": "Kizoku Tensei: Megumareta Umare kara Saikyou no Chikara wo Eru",
+      "cover": "https://images.anime3rb.com/450342/153722.jpg"
+    },
+    {
+      "slug": "kobayashi-san-chi-no-maid-dragon-samishigariya-no-ryuu",
+      "name": "Kobayashi-san Chi no Maid Dragon: Samishigariya no Ryuu",
+      "cover": "https://images.anime3rb.com/501115/148744.jpg"
+    },
+    {
+      "slug": "koko-wa-ore-ni-makasete-saki-ni-ike-to-itte-kara-10-nen-ga-tattara-densetsu-ni-natteita",
+      "name": "Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.",
+      "cover": "https://images.anime3rb.com/505939/154308.jpg"
+    },
+    {
+      "slug": "koori-no-jouheki",
+      "name": "Koori no Jouheki",
+      "cover": "https://images.anime3rb.com/472642/154933.jpg"
+    },
+    {
+      "slug": "koori-no-jouheki-2nd-season",
+      "name": "Koori no Jouheki 2nd Season",
+      "cover": "https://images.anime3rb.com/543173/159754.jpg"
+    },
+    {
+      "slug": "kore-kaite-shine",
+      "name": "Kore Kaite Shine",
+      "cover": "https://images.anime3rb.com/505940/154997.jpg"
+    },
+    {
+      "slug": "koujo-denka-no-kateikyoushi",
+      "name": "Koujo Denka no Kateikyoushi",
+      "cover": "https://images.anime3rb.com/386221/150685.jpg"
+    },
+    {
+      "slug": "koujo-denka-no-kateikyoushi-recap",
+      "name": "Koujo Denka no Kateikyoushi Recap",
+      "cover": "https://images.anime3rb.com/386220/150685.jpg"
+    },
+    {
+      "slug": "koukaku-kidoutai-arise-ghost-in-the-shell-border5-pyrophoric-cult",
+      "name": "Koukaku Kidoutai Arise: Ghost in the Shell - Border:5 Pyrophoric Cult",
+      "cover": "https://images.anime3rb.com/316880/5815g24jt4424.jpg"
+    },
+    {
+      "slug": "koukaku-kidoutai-tv",
+      "name": "Koukaku Kidoutai (TV)",
+      "cover": "https://images.anime3rb.com/506671/158717.jpg"
+    },
+    {
+      "slug": "kowloon-generic-romance",
+      "name": "Kowloon Generic Romance",
+      "cover": "https://images.anime3rb.com/321322/16860f40e88660.jpg"
+    },
+    {
+      "slug": "kubo-san-wa-mob-wo-yurusanai",
+      "name": "Kubo-san wa Mob wo Yurusanai",
+      "cover": "https://images.anime3rb.com/408750/132330.jpg"
+    },
+    {
+      "slug": "kujima-utaeba-ie-hororo",
+      "name": "Kujima Utaeba Ie Hororo",
+      "cover": "https://images.anime3rb.com/475023/155195.jpg"
+    },
+    {
+      "slug": "kun-tun-tianxia-zhi-zhang-men-guilai",
+      "name": "Kun Tun Tianxia Zhi Zhang Men Guilai",
+      "cover": "https://images.anime3rb.com/510298/157438.jpg"
+    },
+    {
+      "slug": "kuroneko-to-majo-no-kyoushitsu",
+      "name": "Kuroneko to Majo no Kyoushitsu",
+      "cover": "https://images.anime3rb.com/476281/153989.jpg"
+    },
+    {
+      "slug": "kuroshitsuji-kishuku-gakkou-hen",
+      "name": "Kuroshitsuji: Kishuku Gakkou-hen",
+      "cover": "https://images.anime3rb.com/546389/141820.jpg"
+    },
+    {
+      "slug": "kusuriya-no-hitorigoto-3rd-season",
+      "name": "Kusuriya no Hitorigoto 3rd Season",
+      "cover": "https://images.anime3rb.com/554427/160277.jpg"
+    },
+    {
+      "slug": "kyoufu-collector",
+      "name": "Kyoufu Collector",
+      "cover": "https://images.anime3rb.com/546388/160122.jpg"
+    },
+    {
+      "slug": "kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku",
+      "name": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+      "cover": "https://images.anime3rb.com/556074/159223.jpg"
+    },
+    {
+      "slug": "kyuujitsu-no-warumono-san",
+      "name": "Kyuujitsu no Warumono-san",
+      "cover": "https://images.anime3rb.com/344378/1688731453cf02.jpg"
+    },
+    {
+      "slug": "lazarus",
+      "name": "Lazarus",
+      "cover": "https://images.anime3rb.com/323243/168645f0472acf.jpg"
+    },
+    {
+      "slug": "lets-go-kaiki-gumi",
+      "name": "Let's Go Kaiki-gumi",
+      "cover": "https://images.anime3rb.com/508982/158581.jpg"
+    },
+    {
+      "slug": "lets-play-quest-darake-no-my-life",
+      "name": "Let's Play: Quest-darake no My Life",
+      "cover": "https://images.anime3rb.com/422610/150376.jpg"
+    },
+    {
+      "slug": "leviathan",
+      "name": "Leviathan",
+      "cover": "https://images.anime3rb.com/330073/168707e531f2e6.jpg"
+    },
+    {
+      "slug": "liar-game",
+      "name": "Liar Game",
+      "cover": "https://images.anime3rb.com/534882/158634.jpg"
+    },
+    {
+      "slug": "ling-long-incarnation",
+      "name": "Ling Long: Incarnation",
+      "cover": "https://images.anime3rb.com/523251/157575.jpg"
+    },
+    {
+      "slug": "ling-long-incarnation-final-chapter",
+      "name": "Ling Long: Incarnation Final Chapter",
+      "cover": "https://images.anime3rb.com/523358/114704.jpg"
+    },
+    {
+      "slug": "ling-long-incarnation-middle-chapter",
+      "name": "Ling Long: Incarnation Middle Chapter",
+      "cover": "https://images.anime3rb.com/523356/109518.jpg"
+    },
+    {
+      "slug": "ling-long-incarnation-part-2",
+      "name": "Ling Long: Incarnation Part 2",
+      "cover": "https://images.anime3rb.com/523357/109517.jpg"
+    },
+    {
+      "slug": "ling-long-incarnation-special",
+      "name": "Ling Long: Incarnation Special",
+      "cover": "https://images.anime3rb.com/523359/155722.jpg"
+    },
+    {
+      "slug": "long-zu-ii-daowangzhe-zhi-tong",
+      "name": "Long Zu II: Daowangzhe Zhi Tong",
+      "cover": "https://images.anime3rb.com/419699/147273.jpg"
+    },
+    {
+      "slug": "loop-7-kaime-no-akuyaku-reijou-wa-moto-tekikoku-de-jiyuu-kimama-na-hanayome-seikatsu-wo-mankitsu-suru",
+      "name": "Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",
+      "cover": "https://images.anime3rb.com/374148/140617.jpg"
+    },
+    {
+      "slug": "lv999-no-murabito",
+      "name": "Lv999 no Murabito",
+      "cover": "https://images.anime3rb.com/504708/158400.jpg"
+    },
+    {
+      "slug": "maebashi-witches",
+      "name": "Maebashi Witches",
+      "cover": "https://images.anime3rb.com/316882/16858b38d08a7e.jpg"
+    },
+    {
+      "slug": "magic-knight-rayearth-2026",
+      "name": "Magic Knight Rayearth (2026)",
+      "cover": "https://images.anime3rb.com/545211/160268.jpg"
+    },
+    {
+      "slug": "magicalexplorer",
+      "name": "Magical★Explorer",
+      "cover": "https://images.anime3rb.com/543759/160106.jpg"
+    },
+    {
+      "slug": "mahou-no-shimai-lulutto-lilly",
+      "name": "Mahou no Shimai Lulutto Lilly",
+      "cover": "https://images.anime3rb.com/479190/155721.jpg"
+    },
+    {
+      "slug": "mahou-shoujo-lyrical-nanoha-exceeds-gun-blaze-vengeance",
+      "name": "Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance",
+      "cover": "https://images.anime3rb.com/505947/158611.jpg"
+    },
+    {
+      "slug": "maid-san-wa-taberu-dake",
+      "name": "Maid-san wa Taberu dake",
+      "cover": "https://images.anime3rb.com/471273/156007.jpg"
+    },
+    {
+      "slug": "mairimashita-iruma-kun-4th-season",
+      "name": "Mairimashita! Iruma-kun 4th Season",
+      "cover": "https://images.anime3rb.com/472909/154048.jpg"
+    },
+    {
+      "slug": "majo-to-yajuu",
+      "name": "Majo to Yajuu",
+      "cover": "https://images.anime3rb.com/463664/139745.jpg"
+    },
+    {
+      "slug": "majutsushi-kunon-wa-mieteiru",
+      "name": "Majutsushi Kunon wa Mieteiru",
+      "cover": "https://images.anime3rb.com/450339/154459.jpg"
+    },
+    {
+      "slug": "mao",
+      "name": "Mao",
+      "cover": "https://images.anime3rb.com/505032/156386.jpg"
+    },
+    {
+      "slug": "maou-no-musume-wa-yasashisugiru",
+      "name": "Maou no Musume wa Yasashisugiru!!",
+      "cover": "https://images.anime3rb.com/450184/154083.jpg"
+    },
+    {
+      "slug": "marriagetoxin",
+      "name": "Marriagetoxin",
+      "cover": "https://images.anime3rb.com/507737/154309.jpg"
+    },
+    {
+      "slug": "marronnier-oukoku-no-shichinin-no-kishi",
+      "name": "Marronnier Oukoku no Shichinin no Kishi",
+      "cover": "https://images.anime3rb.com/543357/160198.jpg"
+    },
+    {
+      "slug": "mata-korosarete-shimatta-no-desu-ne-tantei-sama",
+      "name": "Mata Korosarete Shimatta no desu ne, Tantei-sama",
+      "cover": "https://images.anime3rb.com/472379/156152.jpg"
+    },
+    {
+      "slug": "mato-seihei-no-slave-2",
+      "name": "Mato Seihei no Slave 2",
+      "cover": "https://images.anime3rb.com/507615/148737.jpg"
+    },
+    {
+      "slug": "mattaku-saikin-no-tantei-to-kitara",
+      "name": "Mattaku Saikin no Tantei to Kitara",
+      "cover": "https://images.anime3rb.com/385144/149460.jpg"
+    },
+    {
+      "slug": "mayonaka-heart-tune",
+      "name": "Mayonaka Heart Tune",
+      "cover": "https://images.anime3rb.com/450185/152823.jpg"
+    },
+    {
+      "slug": "mebius-dust",
+      "name": "Mebius Dust",
+      "cover": "https://images.anime3rb.com/507496/158352.jpg"
+    },
+    {
+      "slug": "medalist",
+      "name": "Medalist",
+      "cover": "https://images.anime3rb.com/463031/146850.jpg"
+    },
+    {
+      "slug": "medalist-2nd-season",
+      "name": "Medalist 2nd Season",
+      "cover": "https://images.anime3rb.com/478364/155038.jpg"
+    },
+    {
+      "slug": "megami-isekai-tensei-nani-ni-naritai-desu-ka-ore-yuusha-no-rokkotsu-de",
+      "name": "Megami \"Isekai Tensei Nani ni Naritai desu ka\" Ore \"Yuusha no Rokkotsu de\"",
+      "cover": "https://images.anime3rb.com/474235/156005.jpg"
+    },
+    {
+      "slug": "meitantei-conan-30-gou-satsujin-jiken",
+      "name": "Meitantei Conan: 30-gou Satsujin Jiken",
+      "cover": "https://images.anime3rb.com/544296/160011.jpg"
+    },
+    {
+      "slug": "meitantei-conan-hanamaru-na-answer",
+      "name": "Meitantei Conan: Hanamaru na Answer",
+      "cover": "https://images.anime3rb.com/498632/158377.jpg"
+    },
+    {
+      "slug": "meitantei-conan-movie-28-sekigan-no-flashback",
+      "name": "Meitantei Conan Movie 28: Sekigan no Flashback",
+      "cover": "https://images.anime3rb.com/414834/148145.jpg"
+    },
+    {
+      "slug": "meitantei-conan-movie-29-highway-no-datenshi",
+      "name": "Meitantei Conan Movie 29: Highway no Datenshi",
+      "cover": "https://images.anime3rb.com/564105/155583.jpg"
+    },
+    {
+      "slug": "meitantei-precure",
+      "name": "Meitantei Precure!",
+      "cover": "https://images.anime3rb.com/473944/154944.jpg"
+    },
+    {
+      "slug": "metal-skin-panic-madox-01",
+      "name": "Metal Skin Panic MADOX-01",
+      "cover": "https://images.anime3rb.com/347574/1688cb6c8d41b2.jpg"
+    },
+    {
+      "slug": "mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai",
+      "name": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
+      "cover": "https://images.anime3rb.com/544292/160053.jpg"
+    },
+    {
+      "slug": "mf-ghost-3rd-season",
+      "name": "MF Ghost 3rd Season",
+      "cover": "https://images.anime3rb.com/450181/154458.jpg"
+    },
+    {
+      "slug": "mikadono-sanshimai-wa-angai-choroi",
+      "name": "Mikadono Sanshimai wa Angai, Choroi.",
+      "cover": "https://images.anime3rb.com/385145/150965.jpg"
+    },
+    {
+      "slug": "mikata-ga-yowasugite-hojo-mahou-ni-tesshiteita-kyuutei-mahoushi-tsuihou-sarete-saikyou-wo-mezasu",
+      "name": "Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou sarete Saikyou wo Mezasu",
+      "cover": "https://images.anime3rb.com/424129/153360.jpg"
+    },
+    {
+      "slug": "mizu-zokusei-no-mahoutsukai",
+      "name": "Mizu Zokusei no Mahoutsukai",
+      "cover": "https://images.anime3rb.com/388343/151072.jpg"
+    },
+    {
+      "slug": "mofa-gongzhu-de-xiao-fannao",
+      "name": "Mofa Gongzhu de Xiao Fannao",
+      "cover": "https://images.anime3rb.com/429240/152271.jpg"
+    },
+    {
+      "slug": "mono",
+      "name": "Mono",
+      "cover": "https://images.anime3rb.com/321317/16860f17f4fe3f.jpg"
+    },
+    {
+      "slug": "mononoke-movie-2-hinezumi",
+      "name": "Mononoke Movie 2: Hinezumi",
+      "cover": "https://images.anime3rb.com/363553/147889.jpg"
+    },
+    {
+      "slug": "mononoke-movie-3-hebigami",
+      "name": "Mononoke Movie 3: Hebigami",
+      "cover": "https://images.anime3rb.com/563340/156670.jpg"
+    },
+    {
+      "slug": "muchuu-sa-kimi-ni",
+      "name": "Muchuu sa, Kimi ni.",
+      "cover": "https://images.anime3rb.com/385146/150668.jpg"
+    },
+    {
+      "slug": "mujikaku-seijo-wa-kyou-mo-muishiki-ni-chikara-wo-tare-nagasu",
+      "name": "Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu",
+      "cover": "https://images.anime3rb.com/504544/158373.jpg"
+    },
+    {
+      "slug": "mushoku-no-eiyuu-betsu-ni-skill-nanka-iranakatta-n-da-ga",
+      "name": "Mushoku no Eiyuu: Betsu ni Skill Nanka Iranakatta n da ga",
+      "cover": "https://images.anime3rb.com/423132/151097.jpg"
+    },
+    {
+      "slug": "mushoku-tensei-iii-isekai-ittara-honki-dasu",
+      "name": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+      "cover": "https://images.anime3rb.com/505774/158340.jpg"
+    },
+    {
+      "slug": "my-melody-kuromi",
+      "name": "My Melody & Kuromi",
+      "cover": "https://images.anime3rb.com/342704/16883f7db0e0e5.jpg"
+    },
+    {
+      "slug": "nageki-no-bourei-wa-intai-shitai-part-2",
+      "name": "Nageki no Bourei wa Intai shitai Part 2",
+      "cover": "https://images.anime3rb.com/420310/152063.jpg"
+    },
+    {
+      "slug": "natsume-yuujinchou-shichi-nobashita-te-wa",
+      "name": "Natsume Yuujinchou Shichi: Nobashita Te wa",
+      "cover": "https://images.anime3rb.com/416655/150011.jpg"
+    },
+    {
+      "slug": "nazotoki-wa-dinner-no-ato-de",
+      "name": "Nazotoki wa Dinner no Ato de",
+      "cover": "https://images.anime3rb.com/316171/1685766742cb50.jpg"
+    },
+    {
+      "slug": "necronomico-no-cosmic-horror-show",
+      "name": "Necronomico no Cosmic Horror Show",
+      "cover": "https://images.anime3rb.com/385147/150343.jpg"
+    },
+    {
+      "slug": "needy-girl-overdose",
+      "name": "Needy Girl Overdose",
+      "cover": "https://images.anime3rb.com/473057/154935.jpg"
+    },
+    {
+      "slug": "neko-to-ryuu",
+      "name": "Neko to Ryuu",
+      "cover": "https://images.anime3rb.com/503097/157796.jpg"
+    },
+    {
+      "slug": "netsuzou-trap",
+      "name": "Netsuzou TRap",
+      "cover": "https://images.anime3rb.com/323562/168653f7e77192.jpg"
+    },
+    {
+      "slug": "new-panty-stocking-with-garterbelt",
+      "name": "New Panty & Stocking with Garterbelt",
+      "cover": "https://images.anime3rb.com/387894/150596.jpg"
+    },
+    {
+      "slug": "nigashita-sakana-wa-ookikatta-ga-tsuriageta-sakana-ga-ookisugita-ken",
+      "name": "Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken",
+      "cover": "https://images.anime3rb.com/471606/155068.jpg"
+    },
+    {
+      "slug": "nige-jouzu-no-wakagimi-2nd-season",
+      "name": "Nige Jouzu no Wakagimi 2nd Season",
+      "cover": "https://images.anime3rb.com/511243/156329.jpg"
+    },
+    {
+      "slug": "nijusseiki-denki-mokuroku-eureka-evrika",
+      "name": "Nijusseiki Denki Mokuroku: Eureka Evrika",
+      "cover": "https://images.anime3rb.com/506018/158475.jpg"
+    },
+    {
+      "slug": "ninja-to-gokudou",
+      "name": "Ninja to Gokudou",
+      "cover": "https://images.anime3rb.com/426170/152147.jpg"
+    },
+    {
+      "slug": "ninja-to-koroshiya-no-futarigurashi",
+      "name": "Ninja to Koroshiya no Futarigurashi",
+      "cover": "https://images.anime3rb.com/319525/1685d6f537cb15.jpg"
+    },
+    {
+      "slug": "nippon-sangoku",
+      "name": "Nippon Sangoku",
+      "cover": "https://images.anime3rb.com/473439/156387.jpg"
+    },
+    {
+      "slug": "niwatori-fighter",
+      "name": "Niwatori Fighter",
+      "cover": "https://images.anime3rb.com/495248/150983.jpg"
+    },
+    {
+      "slug": "noumin-kanren-no-skill-bakka-agetetara-nazeka-tsuyoku-natta",
+      "name": "Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.",
+      "cover": "https://images.anime3rb.com/404698/127328.jpg"
+    },
+    {
+      "slug": "nozomanu-fushi-no-boukensha",
+      "name": "Nozomanu Fushi no Boukensha",
+      "cover": "https://images.anime3rb.com/463665/140287.jpg"
+    },
+    {
+      "slug": "nyaight-of-the-living-cat",
+      "name": "Nyaight of the Living Cat",
+      "cover": "https://images.anime3rb.com/386629/150445.jpg"
+    },
+    {
+      "slug": "odayaka-kizoku-no-kyuuka-no-susume",
+      "name": "Odayaka Kizoku no Kyuuka no Susume.",
+      "cover": "https://images.anime3rb.com/449994/152396.jpg"
+    },
+    {
+      "slug": "ojisan-wa-kawaii-mono-ga-osuki",
+      "name": "Ojisan wa Kawaii Mono ga Osuki.",
+      "cover": "https://images.anime3rb.com/544293/159256.jpg"
+    },
+    {
+      "slug": "ojou-to-banken-kun",
+      "name": "Ojou to Banken-kun",
+      "cover": "https://images.anime3rb.com/409394/139805.jpg"
+    },
+    {
+      "slug": "okiraku-ryoushu-no-tanoshii-ryouchi-bouei-seisankei-majutsu-de-na-mo-naki-mura-wo-saikyou-no-jousai-toshi-ni",
+      "name": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni",
+      "cover": "https://images.anime3rb.com/450186/153908.jpg"
+    },
+    {
+      "slug": "one-piece-dr-chopper-no-bouken-karte-hokoritakaki-gigant-dream",
+      "name": "One Piece: Dr. Chopper no Bouken Karte - Hokoritakaki Gigant Dream",
+      "cover": "https://images.anime3rb.com/377170/151805.jpg"
+    },
+    {
+      "slug": "one-piece-dr-chopper-no-bouken-karte-shinyuu-tachi-no-crossroad",
+      "name": "One Piece: Dr. Chopper no Bouken Karte - Shinyuu-tachi no Crossroad",
+      "cover": "https://images.anime3rb.com/316883/16858b46137461.jpg"
+    },
+    {
+      "slug": "one-piece-dr-chopper-no-bouken-karte-tensai-ga-nokoshita-last-records",
+      "name": "One Piece: Dr. Chopper no Bouken Karte - Tensai ga Nokoshita \"Last Records\"",
+      "cover": "https://images.anime3rb.com/411335/153651.jpg"
+    },
+    {
+      "slug": "one-piece-dr-chopper-no-bouken-karte-uragirimono-tachi-no-masquerade",
+      "name": "One Piece: Dr. Chopper no Bouken Karte - Uragirimono-tachi no Masquerade",
+      "cover": "https://images.anime3rb.com/395527/152287.jpg"
+    },
+    {
+      "slug": "one-piece-heroines",
+      "name": "One Piece: Heroines",
+      "cover": "https://images.anime3rb.com/506013/151415.jpg"
+    },
+    {
+      "slug": "one-punch-man-2nd-season-ichigeki-de-wakaru-maji-furikaeri",
+      "name": "One Punch Man 2nd Season: Ichigeki de Wakaru! Maji Furikaeri!",
+      "cover": "https://images.anime3rb.com/393118/152435.jpg"
+    },
+    {
+      "slug": "one-punch-man-3",
+      "name": "One Punch Man 3",
+      "cover": "https://images.anime3rb.com/394948/148347.jpg"
+    },
+    {
+      "slug": "oni-no-hanayome",
+      "name": "Oni no Hanayome",
+      "cover": "https://images.anime3rb.com/505946/158708.jpg"
+    },
+    {
+      "slug": "onmyou-kaiten-rebirth",
+      "name": "Onmyou Kaiten Re:Birth",
+      "cover": "https://images.anime3rb.com/385148/150503.jpg"
+    },
+    {
+      "slug": "onna-no-sono-no-hoshi",
+      "name": "Onna no Sono no Hoshi",
+      "cover": "https://images.anime3rb.com/367706/128027.jpg"
+    },
+    {
+      "slug": "ore-wa-subete-wo-parry-suru-gyaku-kanchigai-no-sekai-saikyou-wa-boukensha-ni-naritai",
+      "name": "Ore wa Subete wo \"Parry\" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",
+      "cover": "https://images.anime3rb.com/479962/143101.jpg"
+    },
+    {
+      "slug": "oroka-na-tenshi-wa-akuma-to-odoru",
+      "name": "Oroka na Tenshi wa Akuma to Odoru",
+      "cover": "https://images.anime3rb.com/420356/139271.jpg"
+    },
+    {
+      "slug": "osananajimi-to-wa-love-comedy-ni-naranai",
+      "name": "Osananajimi to wa Love Comedy ni Naranai",
+      "cover": "https://images.anime3rb.com/450336/153502.jpg"
+    },
+    {
+      "slug": "oshi-no-ko-3rd-season",
+      "name": "[Oshi no Ko] 3rd Season",
+      "cover": "https://images.anime3rb.com/449993/153329.jpg"
+    },
+    {
+      "slug": "osomatsu-san-4th-season",
+      "name": "Osomatsu-san 4th Season",
+      "cover": "https://images.anime3rb.com/330072/168706b7b112cf.jpg"
+    },
+    {
+      "slug": "otaku-ni-yasashii-gal-wa-inai",
+      "name": "Otaku ni Yasashii Gal wa Inai!?",
+      "cover": "https://images.anime3rb.com/474658/155456.jpg"
+    },
+    {
+      "slug": "otome-game-sekai-wa-mob-ni-kibishii-sekai-desu-2",
+      "name": "Otome Game Sekai wa Mob ni Kibishii Sekai desu 2",
+      "cover": "https://images.anime3rb.com/507081/158337.jpg"
+    },
+    {
+      "slug": "otome-kaijuu-carameliser",
+      "name": "Otome Kaijuu Caraméliser",
+      "cover": "https://images.anime3rb.com/505934/156340.jpg"
+    },
+    {
+      "slug": "otonari-no-tenshi-sama-ni-itsunomanika-dame-ningen-ni-sareteita-ken-2",
+      "name": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2",
+      "cover": "https://images.anime3rb.com/471610/154843.jpg"
+    },
+    {
+      "slug": "peace-maker-kurogane-movie-2-yuumei",
+      "name": "Peace Maker Kurogane Movie 2: Yuumei",
+      "cover": "https://images.anime3rb.com/518684/99215.jpg"
+    },
+    {
+      "slug": "pokemon-sun-moon",
+      "name": "Pokemon Sun & Moon",
+      "cover": "https://images.anime3rb.com/328537/1686d92cf19641.jpg"
+    },
+    {
+      "slug": "pokemon-xyz",
+      "name": "Pokemon XY&Z",
+      "cover": "https://images.anime3rb.com/328536/1686d92b3590fd.jpg"
+    },
+    {
+      "slug": "ponkotsu-fuuki-iin-to-skirt-take-ga-futekisetsu-na-jk-no-hanashi",
+      "name": "Ponkotsu Fuuki Iin to Skirt-take ga Futekisetsu na JK no Hanashi",
+      "cover": "https://images.anime3rb.com/473780/155726.jpg"
+    },
+    {
+      "slug": "potion-wagami-wo-tasukeru",
+      "name": "Potion, Wagami wo Tasukeru",
+      "cover": "https://images.anime3rb.com/429068/151227.jpg"
+    },
+    {
+      "slug": "prism-rondo",
+      "name": "Prism Rondo",
+      "cover": "https://images.anime3rb.com/439169/153881.jpg"
+    },
+    {
+      "slug": "psyren",
+      "name": "Psyren",
+      "cover": "https://images.anime3rb.com/544558/160405.jpg"
+    },
+    {
+      "slug": "puniru-wa-kawaii-slime-2nd-season",
+      "name": "Puniru wa Kawaii Slime 2nd Season",
+      "cover": "https://images.anime3rb.com/386631/150405.jpg"
+    },
+    {
+      "slug": "rakudai-kenja-no-gakuin-musou-nidome-no-tensei-s-rank-cheat-majutsushi-boukenroku",
+      "name": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",
+      "cover": "https://images.anime3rb.com/502576/158376.jpg"
+    },
+    {
+      "slug": "ranma-2024-2nd-season",
+      "name": "Ranma ½ (2024) 2nd Season",
+      "cover": "https://images.anime3rb.com/393504/152084.jpg"
+    },
+    {
+      "slug": "ranma-2024-3rd-season",
+      "name": "Ranma ½ (2024) 3rd Season",
+      "cover": "https://images.anime3rb.com/543760/159199.jpg"
+    },
+    {
+      "slug": "replica-datte-koi-wo-suru",
+      "name": "Replica datte, Koi wo Suru.",
+      "cover": "https://images.anime3rb.com/477079/155671.jpg"
+    },
+    {
+      "slug": "rezero-kara-hajimeru-isekai-seikatsu-4th-season",
+      "name": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+      "cover": "https://images.anime3rb.com/471607/155824.jpg"
+    },
+    {
+      "slug": "rilakkuma",
+      "name": "Rilakkuma",
+      "cover": "https://images.anime3rb.com/526958/158571.jpg"
+    },
+    {
+      "slug": "rock-wa-lady-no-tashinami-deshite",
+      "name": "Rock wa Lady no Tashinami deshite",
+      "cover": "https://images.anime3rb.com/331135/1687230c7a2cf8.jpg"
+    },
+    {
+      "slug": "romelia-senki",
+      "name": "Romelia Senki",
+      "cover": "https://images.anime3rb.com/543353/160008.jpg"
+    },
+    {
+      "slug": "ruri-no-houseki",
+      "name": "Ruri no Houseki",
+      "cover": "https://images.anime3rb.com/390059/148742.jpg"
+    },
+    {
+      "slug": "ryoumin-0-nin-start-no-henkyou-ryoushu-sama",
+      "name": "Ryoumin 0-nin Start no Henkyou Ryoushu-sama",
+      "cover": "https://images.anime3rb.com/505938/158566.jpg"
+    },
+    {
+      "slug": "saigo-ni-hitotsu-dake-onegai-shitemo-yoroshii-deshou-ka",
+      "name": "Saigo ni Hitotsu dake Onegai shitemo Yoroshii deshou ka",
+      "cover": "https://images.anime3rb.com/423439/151754.jpg"
+    },
+    {
+      "slug": "saijaku-tamer-wa-gomi-hiroi-no-tabi-wo-hajimemashita",
+      "name": "Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.",
+      "cover": "https://images.anime3rb.com/404443/138474.jpg"
+    },
+    {
+      "slug": "saijo-no-osewa-takane-no-hanadarake-na-meimonkou-de-gakuin-ichi-no-ojousama-seikatsu-nouryoku-kaimu-wo-kagenagara-osewa-suru-koto-ni-narimashita",
+      "name": "Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",
+      "cover": "https://images.anime3rb.com/505949/157083.jpg"
+    },
+    {
+      "slug": "saikyou-degarashi-ouji-no-anyaku-teii-arasoi",
+      "name": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi",
+      "cover": "https://images.anime3rb.com/506411/158522.jpg"
+    },
+    {
+      "slug": "saikyou-no-ousama-nidome-no-jinsei-wa-nani-wo-suru-season-2",
+      "name": "Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru? Season 2",
+      "cover": "https://images.anime3rb.com/471605/156028.jpg"
+    },
+    {
+      "slug": "saikyou-no-shokugyou-wa-yuusha-demo-kenja-demo-naku-kanteishi-kari-rashii-desu-yo",
+      "name": "Saikyou no Shokugyou wa Yuusha demo Kenja demo Naku Kanteishi (Kari) Rashii desu yo?",
+      "cover": "https://images.anime3rb.com/471272/155095.jpg"
+    },
+    {
+      "slug": "saikyou-tank-no-meikyuu-kouryaku-tairyoku-9999-no-rare-skill-mochi-tank-yuusha-party-wo-tsuihou-sareru",
+      "name": "Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",
+      "cover": "https://images.anime3rb.com/541124/140829.jpg"
+    },
+    {
+      "slug": "sakamoto-days-part-2",
+      "name": "Sakamoto Days Part 2",
+      "cover": "https://images.anime3rb.com/333419/1687616d928cc3.jpg"
+    },
+    {
+      "slug": "sanda",
+      "name": "Sanda",
+      "cover": "https://images.anime3rb.com/423605/151767.jpg"
+    },
+    {
+      "slug": "sasaki-to-pii-chan",
+      "name": "Sasaki to Pii-chan",
+      "cover": "https://images.anime3rb.com/545390/139672.jpg"
+    },
+    {
+      "slug": "sasaki-to-pii-chan-season-2",
+      "name": "Sasaki to Pii-chan Season 2",
+      "cover": "https://images.anime3rb.com/545209/159979.jpg"
+    },
+    {
+      "slug": "sawaranaide-kotesashi-kun",
+      "name": "Sawaranaide Kotesashi-kun",
+      "cover": "https://images.anime3rb.com/436729/150482.jpg"
+    },
+    {
+      "slug": "sayonara-lara",
+      "name": "Sayonara Lara",
+      "cover": "https://images.anime3rb.com/506017/156343.jpg"
+    },
+    {
+      "slug": "seihantai-na-kimi-to-boku",
+      "name": "Seihantai na Kimi to Boku",
+      "cover": "https://images.anime3rb.com/457439/154457.jpg"
+    },
+    {
+      "slug": "seihantai-na-kimi-to-boku-2nd-season",
+      "name": "Seihantai na Kimi to Boku 2nd Season",
+      "cover": "https://images.anime3rb.com/506020/158409.jpg"
+    },
+    {
+      "slug": "seishun-buta-yarou-wa-santa-claus-no-yume-wo-minai",
+      "name": "Seishun Buta Yarou wa Santa Claus no Yume wo Minai",
+      "cover": "https://images.anime3rb.com/389027/149858.jpg"
+    },
+    {
+      "slug": "seitokai-ni-mo-ana-wa-aru",
+      "name": "Seitokai ni mo Ana wa Aru!",
+      "cover": "https://images.anime3rb.com/549339/160134.jpg"
+    },
+    {
+      "slug": "sekai-saikyou-no-kouei-meikyuukoku-no-shinjin-tansakusha",
+      "name": "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha",
+      "cover": "https://images.anime3rb.com/506015/157378.jpg"
+    },
+    {
+      "slug": "sekai-saikyou-no-majo-hajimemashita",
+      "name": "Sekai Saikyou no Majo, Hajimemashita",
+      "cover": "https://images.anime3rb.com/545210/159753.jpg"
+    },
+    {
+      "slug": "sentai-daishikkaku-2nd-season",
+      "name": "Sentai Daishikkaku 2nd Season",
+      "cover": "https://images.anime3rb.com/341191/16881cba5879a0.jpg"
+    },
+    {
+      "slug": "shabake",
+      "name": "Shabake",
+      "cover": "https://images.anime3rb.com/429842/152179.jpg"
+    },
+    {
+      "slug": "shibou-yuugi-de-meshi-wo-kuu",
+      "name": "Shibou Yuugi de Meshi wo Kuu.",
+      "cover": "https://images.anime3rb.com/449996/151169.jpg"
+    },
+    {
+      "slug": "shibou-yuugi-de-meshi-wo-kuu-44-cloudy-beach",
+      "name": "Shibou Yuugi de Meshi wo Kuu. 44: Cloudy Beach",
+      "cover": "https://images.anime3rb.com/509729/157997.jpg"
+    },
+    {
+      "slug": "shiguang-dailiren-iii",
+      "name": "Shiguang Dailiren III",
+      "cover": "https://images.anime3rb.com/523499/159496.jpg"
+    },
+    {
+      "slug": "shiguang-dailiren-yingdu-pian",
+      "name": "Shiguang Dailiren: Yingdu Pian",
+      "cover": "https://images.anime3rb.com/524891/147189.jpg"
+    },
+    {
+      "slug": "shikanoko-nokonoko-koshitantan",
+      "name": "Shikanoko Nokonoko Koshitantan",
+      "cover": "https://images.anime3rb.com/517292/143324.jpg"
+    },
+    {
+      "slug": "shin-samurai-den-yaiba",
+      "name": "Shin Samurai-den Yaiba",
+      "cover": "https://images.anime3rb.com/389242/150755.jpg"
+    },
+    {
+      "slug": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen",
+      "name": "Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen",
+      "cover": "https://images.anime3rb.com/542227/159518.jpg"
+    },
+    {
+      "slug": "shinigami-bocchan-to-kuro-maid-3rd-season",
+      "name": "Shinigami Bocchan to Kuro Maid 3rd Season",
+      "cover": "https://images.anime3rb.com/541123/142714.jpg"
+    },
+    {
+      "slug": "shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
+      "name": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "cover": "https://images.anime3rb.com/547103/159863.jpg"
+    },
+    {
+      "slug": "shinjiteita-nakama-tachi-ni-dungeon-okuchi-de-korosarekaketa-ga-gift-mugen-gacha-de-level-9999-no-nakama-tachi-wo-te-ni-irete-moto-party-member-to-sekai-ni-fukushuu-zamaa-shimasu",
+      "name": "Shinjiteita Nakama-tachi ni Dungeon Okuchi de Korosarekaketa ga Gift \"Mugen Gacha\" de Level 9999 no Nakama-tachi wo Te ni Irete Moto Party Member to Sekai ni Fukushuu & \"Zamaa!\" Shimasu!",
+      "cover": "https://images.anime3rb.com/423893/151246.jpg"
+    },
+    {
+      "slug": "shiotaiou-no-satou-san-ga-ore-ni-dake-amai",
+      "name": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "cover": "https://images.anime3rb.com/544675/160129.jpg"
+    },
+    {
+      "slug": "shirobuta-kizoku-desu-ga-zense-no-kioku-ga-haeta-node-hiyoko-na-otouto-sodatemasu",
+      "name": "Shirobuta Kizoku desu ga Zense no Kioku ga Haeta node Hiyoko na Otouto Sodatemasu",
+      "cover": "https://images.anime3rb.com/322571/16863075b5c15f.jpg"
+    },
+    {
+      "slug": "shiunji-ke-no-kodomotachi",
+      "name": "Shiunji-ke no Kodomotachi",
+      "cover": "https://images.anime3rb.com/318139/1685ad55b5ca38.jpg"
+    },
+    {
+      "slug": "short-peace",
+      "name": "Short Peace",
+      "cover": "https://images.anime3rb.com/517899/01KZ0GWJXE0T6GWYF0W5KAZ337.jpg"
+    },
+    {
+      "slug": "shuiro-no-kamen",
+      "name": "Shuiro no Kamen",
+      "cover": "https://images.anime3rb.com/546182/159977.jpg"
+    },
+    {
+      "slug": "shunkashuutou-daikousha-haru-no-mai",
+      "name": "Shunkashuutou Daikousha: Haru no Mai",
+      "cover": "https://images.anime3rb.com/471271/156385.jpg"
+    },
+    {
+      "slug": "shuumatsu-no-walkure-iii",
+      "name": "Shuumatsu no Walküre III",
+      "cover": "https://images.anime3rb.com/418463/153510.jpg"
+    },
+    {
+      "slug": "shuumatsu-touring",
+      "name": "Shuumatsu Touring",
+      "cover": "https://images.anime3rb.com/424127/151599.jpg"
+    },
+    {
+      "slug": "si-vis-the-sound-of-heroes",
+      "name": "SI-VIS: The Sound of Heroes",
+      "cover": "https://images.anime3rb.com/450345/154342.jpg"
+    },
+    {
+      "slug": "silent-witch-chinmoku-no-majo-no-kakushigoto",
+      "name": "Silent Witch: Chinmoku no Majo no Kakushigoto",
+      "cover": "https://images.anime3rb.com/393120/149732.jpg"
+    },
+    {
+      "slug": "silent-witch-chinmoku-no-majo-no-kakushigoto-sennyuu-kiroku",
+      "name": "Silent Witch: Chinmoku no Majo no Kakushigoto - Sennyuu Kiroku",
+      "cover": "https://images.anime3rb.com/393121/151912.jpg"
+    },
+    {
+      "slug": "slime-taoshite-300-nen-shiranai-uchi-ni-level-max-ni-nattemashita-sono-ni",
+      "name": "Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita: Sono Ni",
+      "cover": "https://images.anime3rb.com/316170/1685765984268b.jpg"
+    },
+    {
+      "slug": "sono-bisque-doll-wa-koi-wo-suru-season-2",
+      "name": "Sono Bisque Doll wa Koi wo Suru Season 2",
+      "cover": "https://images.anime3rb.com/386132/150787.jpg"
+    },
+    {
+      "slug": "sora-wa-akai-kawa-no-hotori",
+      "name": "Sora wa Akai Kawa no Hotori",
+      "cover": "https://images.anime3rb.com/506732/158138.jpg"
+    },
+    {
+      "slug": "sousou-no-frieren-2nd-season",
+      "name": "Sousou no Frieren 2nd Season",
+      "cover": "https://images.anime3rb.com/439444/154528.jpg"
+    },
+    {
+      "slug": "sozai-saishuka-no-isekai-ryokouki",
+      "name": "Sozai Saishuka no Isekai Ryokouki",
+      "cover": "https://images.anime3rb.com/421481/151136.jpg"
+    },
+    {
+      "slug": "spy-x-family-season-3",
+      "name": "Spy x Family Season 3",
+      "cover": "https://images.anime3rb.com/424126/151793.jpg"
+    },
+    {
+      "slug": "steel-ball-run-jojo-no-kimyou-na-bouken",
+      "name": "Steel Ball Run: JoJo no Kimyou na Bouken",
+      "cover": "https://images.anime3rb.com/465575/154111.jpg"
+    },
+    {
+      "slug": "sugar-apple-fairy-tale-part-2",
+      "name": "Sugar Apple Fairy Tale Part 2",
+      "cover": "https://images.anime3rb.com/373182/138042.jpg"
+    },
+    {
+      "slug": "summer-pockets",
+      "name": "Summer Pockets",
+      "cover": "https://images.anime3rb.com/390056/148602.jpg"
+    },
+    {
+      "slug": "super-dragon-ball-heroes",
+      "name": "Super Dragon Ball Heroes",
+      "cover": "https://images.anime3rb.com/316994/16859063db2f6f.jpg"
+    },
+    {
+      "slug": "super-no-ura-de-yani-suu-futari",
+      "name": "Super no Ura de Yani Suu Futari",
+      "cover": "https://images.anime3rb.com/507616/156339.jpg"
+    },
+    {
+      "slug": "sutopuri-movie-hajimari-no-monogatari-strawberry-school-festival",
+      "name": "SutoPuri Movie: Hajimari no Monogatari - Strawberry School Festival!!!",
+      "cover": "https://images.anime3rb.com/318478/1685b6f8396c15.jpg"
+    },
+    {
+      "slug": "tadaima-ojamasaremasu",
+      "name": "Tadaima, Ojamasaremasu!",
+      "cover": "https://images.anime3rb.com/474234/156106.jpg"
+    },
+    {
+      "slug": "tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai",
+      "name": "Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai",
+      "cover": "https://images.anime3rb.com/506610/156268.jpg"
+    },
+    {
+      "slug": "taiyou-yori-mo-mabushii-hoshi",
+      "name": "Taiyou yori mo Mabushii Hoshi",
+      "cover": "https://images.anime3rb.com/423437/152176.jpg"
+    },
+    {
+      "slug": "takopii-no-genzai",
+      "name": "Takopii no Genzai",
+      "cover": "https://images.anime3rb.com/323244/16864638e9578b.jpg"
+    },
+    {
+      "slug": "tamon-kun-ima-docchi",
+      "name": "Tamon-kun Ima Docchi!?",
+      "cover": "https://images.anime3rb.com/449995/153320.jpg"
+    },
+    {
+      "slug": "tank-chair",
+      "name": "Tank Chair",
+      "cover": "https://images.anime3rb.com/544288/159472.jpg"
+    },
+    {
+      "slug": "tantei-wa-mou-shindeiru-season-2",
+      "name": "Tantei wa Mou, Shindeiru. Season 2",
+      "cover": "https://images.anime3rb.com/545208/160406.jpg"
+    },
+    {
+      "slug": "tate-no-yuusha-no-nariagari-season-4",
+      "name": "Tate no Yuusha no Nariagari Season 4",
+      "cover": "https://images.anime3rb.com/330071/168706b1a49c9a.jpg"
+    },
+    {
+      "slug": "tefuda-ga-oome-no-victoria",
+      "name": "Tefuda ga Oome no Victoria",
+      "cover": "https://images.anime3rb.com/506672/158743.jpg"
+    },
+    {
+      "slug": "tempal-item-no-chikara",
+      "name": "Tempal: Item no Chikara",
+      "cover": "https://images.anime3rb.com/541178/160022.jpg"
+    },
+    {
+      "slug": "tenkou-saki-no-seiso-karen-na-bishoujo-ga-mukashi-danshi-to-omotte-issho-ni-asonda-osananajimi-datta-ken",
+      "name": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",
+      "cover": "https://images.anime3rb.com/506413/158564.jpg"
+    },
+    {
+      "slug": "tenmaku-no-jaadugar",
+      "name": "Tenmaku no Jaadugar",
+      "cover": "https://images.anime3rb.com/505945/158227.jpg"
+    },
+    {
+      "slug": "tensei-akujo-no-kuro-rekishi",
+      "name": "Tensei Akujo no Kuro Rekishi",
+      "cover": "https://images.anime3rb.com/429776/150603.jpg"
+    },
+    {
+      "slug": "tensei-akujo-no-kuro-rekishi-ova",
+      "name": "Tensei Akujo no Kuro Rekishi OVA",
+      "cover": "https://images.anime3rb.com/473535/156597.jpg"
+    },
+    {
+      "slug": "tensei-goblin-dakedo-shitsumon-aru",
+      "name": "Tensei Goblin dakedo Shitsumon Aru?",
+      "cover": "https://images.anime3rb.com/544557/159941.jpg"
+    },
+    {
+      "slug": "tensei-kizoku-kantei-skill-de-nariagaru-3rd-season",
+      "name": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "cover": "https://images.anime3rb.com/541179/159859.jpg"
+    },
+    {
+      "slug": "tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
+      "name": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "cover": "https://images.anime3rb.com/543354/156338.jpg"
+    },
+    {
+      "slug": "tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-wo-kiwamemasu-2nd-season",
+      "name": "Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu 2nd Season",
+      "cover": "https://images.anime3rb.com/387895/149614.jpg"
+    },
+    {
+      "slug": "tensei-shitara-dragon-no-tamago-datta",
+      "name": "Tensei shitara Dragon no Tamago datta",
+      "cover": "https://images.anime3rb.com/508072/156107.jpg"
+    },
+    {
+      "slug": "tensei-shitara-ken-deshita",
+      "name": "Tensei shitara Ken deshita",
+      "cover": "https://images.anime3rb.com/562899/127909.jpg"
+    },
+    {
+      "slug": "tensei-shitara-slime-datta-ken-4th-season",
+      "name": "Tensei shitara Slime Datta Ken 4th Season",
+      "cover": "https://images.anime3rb.com/471608/156389.jpg"
+    },
+    {
+      "slug": "tensei-shitara-slime-datta-ken-movie-2-soukai-no-namida-hen",
+      "name": "Tensei shitara Slime Datta Ken Movie 2: Soukai no Namida-hen",
+      "cover": "https://images.anime3rb.com/518620/153665.jpg"
+    },
+    {
+      "slug": "tensui-no-sakuna-hime-kokorowa-inasaku-nisshi",
+      "name": "Tensui no Sakuna-hime: Kokorowa Inasaku Nisshi",
+      "cover": "https://images.anime3rb.com/463030/155016.jpg"
+    },
+    {
+      "slug": "teogonia",
+      "name": "Teogonia",
+      "cover": "https://images.anime3rb.com/320295/1685efa3919f6c.jpg"
+    },
+    {
+      "slug": "tetsunabe-no-jan",
+      "name": "Tetsunabe no Jan!",
+      "cover": "https://images.anime3rb.com/506014/158686.jpg"
+    },
+    {
+      "slug": "the-first-slam-dunk",
+      "name": "The First Slam Dunk",
+      "cover": "https://images.anime3rb.com/417992/129284.jpg"
+    },
+    {
+      "slug": "the-new-gate",
+      "name": "The New Gate",
+      "cover": "https://images.anime3rb.com/386222/141857.jpg"
+    },
+    {
+      "slug": "the-ribbon-hero",
+      "name": "The Ribbon Hero",
+      "cover": "https://images.anime3rb.com/521477/158218.jpg"
+    },
+    {
+      "slug": "thunder-3",
+      "name": "Thunder 3",
+      "cover": "https://images.anime3rb.com/507153/155283.jpg"
+    },
+    {
+      "slug": "toaru-anbu-no-item",
+      "name": "Toaru Anbu no Item",
+      "cover": "https://images.anime3rb.com/546179/159988.jpg"
+    },
+    {
+      "slug": "toku-touken-ranbu-hanamaru-setsugetsuka",
+      "name": "Toku: Touken Ranbu - Hanamaru - Setsugetsuka",
+      "cover": "https://images.anime3rb.com/382231/121779.jpg"
+    },
+    {
+      "slug": "tokyo-revengers-santen-sensou-hen",
+      "name": "Tokyo Revengers: Santen Sensou-hen",
+      "cover": "https://images.anime3rb.com/543176/159720.jpg"
+    },
+    {
+      "slug": "tomodachi-no-imouto-ga-ore-ni-dake-uzai",
+      "name": "Tomodachi no Imouto ga Ore ni dake Uzai",
+      "cover": "https://images.anime3rb.com/424332/151694.jpg"
+    },
+    {
+      "slug": "tondemo-skill-de-isekai-hourou-meshi-2",
+      "name": "Tondemo Skill de Isekai Hourou Meshi 2",
+      "cover": "https://images.anime3rb.com/426169/151772.jpg"
+    },
+    {
+      "slug": "tongari-boushi-no-atelier",
+      "name": "Tongari Boushi no Atelier",
+      "cover": "https://images.anime3rb.com/471611/155542.jpg"
+    },
+    {
+      "slug": "tougen-anki",
+      "name": "Tougen Anki",
+      "cover": "https://images.anime3rb.com/335729/168797fe916e6c.jpg"
+    },
+    {
+      "slug": "tougen-anki-nikko-kegon-no-taki-hen",
+      "name": "Tougen Anki: Nikko Kegon no Taki-hen",
+      "cover": "https://images.anime3rb.com/546180/160147.jpg"
+    },
+    {
+      "slug": "toujima-tanzaburou-wa-kamen-rider-ni-naritai",
+      "name": "Toujima Tanzaburou wa Kamen Rider ni Naritai",
+      "cover": "https://images.anime3rb.com/450592/152139.jpg"
+    },
+    {
+      "slug": "toumei-na-yoru-ni-kakeru-kimi-to-me-ni-mienai-koi-wo-shita",
+      "name": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+      "cover": "https://images.anime3rb.com/506410/158339.jpg"
+    },
+    {
+      "slug": "toumei-otoko-to-ningen-onna-sonouchi-fuufu-ni-naru-futari",
+      "name": "Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari",
+      "cover": "https://images.anime3rb.com/450182/152494.jpg"
+    },
+    {
+      "slug": "towa-no-yuugure",
+      "name": "Towa no Yuugure",
+      "cover": "https://images.anime3rb.com/423214/151734.jpg"
+    },
+    {
+      "slug": "towa-no-yuugure-asa-wo-kokoro-ni-ichi-ni-to-kazoe-yo",
+      "name": "Towa no Yuugure: Asa wo Kokoro ni, Ichi, Ni to Kazoe yo",
+      "cover": "https://images.anime3rb.com/423213/151735.jpg"
+    },
+    {
+      "slug": "trigun-stargaze",
+      "name": "Trigun Stargaze",
+      "cover": "https://images.anime3rb.com/450596/154541.jpg"
+    },
+    {
+      "slug": "tsue-to-tsurugi-no-wistoria-season-2",
+      "name": "Tsue to Tsurugi no Wistoria Season 2",
+      "cover": "https://images.anime3rb.com/471616/155788.jpg"
+    },
+    {
+      "slug": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu",
+      "name": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+      "cover": "https://images.anime3rb.com/544882/160339.jpg"
+    },
+    {
+      "slug": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+      "name": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "cover": "https://images.anime3rb.com/505935/158711.jpg"
+    },
+    {
+      "slug": "tsuihousha-shokudou-e-youkoso",
+      "name": "Tsuihousha Shokudou e Youkoso!",
+      "cover": "https://images.anime3rb.com/385149/149355.jpg"
+    },
+    {
+      "slug": "tsuyokute-new-saga",
+      "name": "Tsuyokute New Saga",
+      "cover": "https://images.anime3rb.com/385150/147753.jpg"
+    },
+    {
+      "slug": "turkey",
+      "name": "Turkey!",
+      "cover": "https://images.anime3rb.com/387631/150952.jpg"
+    },
+    {
+      "slug": "uchi-no-otouto-domo-ga-sumimasen",
+      "name": "Uchi no Otouto-domo ga Sumimasen",
+      "cover": "https://images.anime3rb.com/505941/156345.jpg"
+    },
+    {
+      "slug": "uma-musume-cinderella-gray",
+      "name": "Uma Musume: Cinderella Gray",
+      "cover": "https://images.anime3rb.com/322948/16863dc4472440.jpg"
+    },
+    {
+      "slug": "uma-musume-cinderella-gray-part-2",
+      "name": "Uma Musume: Cinderella Gray Part 2",
+      "cover": "https://images.anime3rb.com/426172/152280.jpg"
+    },
+    {
+      "slug": "uma-musume-pretty-derby-1st-anniversary-special-animation",
+      "name": "Uma Musume: Pretty Derby - 1st Anniversary Special Animation",
+      "cover": "https://images.anime3rb.com/316466/16857f851cc8ce.jpg"
+    },
+    {
+      "slug": "uma-musume-pretty-derby-bnw-no-chikai",
+      "name": "Uma Musume: Pretty Derby - BNW no Chikai",
+      "cover": "https://images.anime3rb.com/316467/16857f859b6f5b.jpg"
+    },
+    {
+      "slug": "uma-musume-pretty-derby-road-to-the-top",
+      "name": "Uma Musume: Pretty Derby - Road to the Top",
+      "cover": "https://images.anime3rb.com/403678/135552.jpg"
+    },
+    {
+      "slug": "uma-musume-pretty-derby-road-to-the-top-movie",
+      "name": "Uma Musume: Pretty Derby - Road to the Top (Movie)",
+      "cover": "https://images.anime3rb.com/403679/142243.jpg"
+    },
+    {
+      "slug": "uma-musume-pretty-derby-shin-jidai-no-tobira",
+      "name": "Uma Musume: Pretty Derby - Shin Jidai no Tobira",
+      "cover": "https://images.anime3rb.com/316468/16857f86bcc911.jpg"
+    },
+    {
+      "slug": "urasekai-picnic",
+      "name": "Urasekai Picnic",
+      "cover": "https://images.anime3rb.com/320297/1685f06838de0d.jpg"
+    },
+    {
+      "slug": "uruwashi-no-yoi-no-tsuki",
+      "name": "Uruwashi no Yoi no Tsuki",
+      "cover": "https://images.anime3rb.com/450346/154569.jpg"
+    },
+    {
+      "slug": "vampire-dormitory",
+      "name": "Vampire Dormitory",
+      "cover": "https://images.anime3rb.com/382332/141863.jpg"
+    },
+    {
+      "slug": "vertex-force",
+      "name": "Vertex Force",
+      "cover": "https://images.anime3rb.com/543758/160012.jpg"
+    },
+    {
+      "slug": "vigilante-boku-no-hero-academia-illegals",
+      "name": "Vigilante: Boku no Hero Academia Illegals",
+      "cover": "https://images.anime3rb.com/322570/16863069f47bdd.jpg"
+    },
+    {
+      "slug": "vigilante-boku-no-hero-academia-illegals-2nd-season",
+      "name": "Vigilante: Boku no Hero Academia Illegals 2nd Season",
+      "cover": "https://images.anime3rb.com/449643/154049.jpg"
+    },
+    {
+      "slug": "wandance",
+      "name": "Wandance",
+      "cover": "https://images.anime3rb.com/430526/151524.jpg"
+    },
+    {
+      "slug": "watari-kun-no-xx-ga-houkai-sunzen",
+      "name": "Watari-kun no xx ga Houkai Sunzen",
+      "cover": "https://images.anime3rb.com/429841/150545.jpg"
+    },
+    {
+      "slug": "watashi-ga-koibito-ni-nareru-wake-nai-jan-muri-muri-muri-ja-nakatta",
+      "name": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (※Muri ja Nakatta!?)",
+      "cover": "https://images.anime3rb.com/401872/150496.jpg"
+    },
+    {
+      "slug": "watashi-ga-koibito-ni-nareru-wake-nai-jan-muri-muri-muri-ja-nakatta-tv-special",
+      "name": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (※Muri ja Nakatta!?) (TV Special)",
+      "cover": "https://images.anime3rb.com/533612/152182.jpg"
+    },
+    {
+      "slug": "watashi-no-shiawase-na-kekkon-2nd-season",
+      "name": "Watashi no Shiawase na Kekkon 2nd Season",
+      "cover": "https://images.anime3rb.com/321633/1686173cbb2b21.jpg"
+    },
+    {
+      "slug": "watashi-no-shiawase-na-kekkon-special",
+      "name": "Watashi no Shiawase na Kekkon Special",
+      "cover": "https://images.anime3rb.com/552559/153740.jpg"
+    },
+    {
+      "slug": "watashi-no-shiawase-na-kekkon-watashi-no-shiawase-na-katachi",
+      "name": "Watashi no Shiawase na Kekkon: Watashi no Shiawase na Katachi",
+      "cover": "https://images.anime3rb.com/321632/1686173c333cd7.jpg"
+    },
+    {
+      "slug": "watashi-wo-tabetai-hitodenashi",
+      "name": "Watashi wo Tabetai, Hitodenashi",
+      "cover": "https://images.anime3rb.com/429775/152368.jpg"
+    },
+    {
+      "slug": "witch-watch",
+      "name": "Witch Watch",
+      "cover": "https://images.anime3rb.com/393119/150689.jpg"
+    },
+    {
+      "slug": "xian-wang-de-richang-shenghuo-5",
+      "name": "Xian Wang de Richang Shenghuo 5",
+      "cover": "https://images.anime3rb.com/450598/152353.jpg"
+    },
+    {
+      "slug": "yami-shibai-15",
+      "name": "Yami Shibai 15",
+      "cover": "https://images.anime3rb.com/392338/150436.jpg"
+    },
+    {
+      "slug": "yami-shibai-16",
+      "name": "Yami Shibai 16",
+      "cover": "https://images.anime3rb.com/449990/154215.jpg"
+    },
+    {
+      "slug": "yani-neko",
+      "name": "Yani Neko",
+      "cover": "https://images.anime3rb.com/505234/156496.jpg"
+    },
+    {
+      "slug": "yano-kun-no-futsuu-no-hibi",
+      "name": "Yano-kun no Futsuu no Hibi",
+      "cover": "https://images.anime3rb.com/422326/152332.jpg"
+    },
+    {
+      "slug": "yaoguai-mingdan",
+      "name": "Yaoguai Mingdan",
+      "cover": "https://images.anime3rb.com/338503/1687d6f2098929.jpg"
+    },
+    {
+      "slug": "yasei-no-last-boss-ga-arawareta",
+      "name": "Yasei no Last Boss ga Arawareta!",
+      "cover": "https://images.anime3rb.com/420311/145051.jpg"
+    },
+    {
+      "slug": "yasei-no-last-boss-ga-arawareta-2nd-season",
+      "name": "Yasei no Last Boss ga Arawareta! 2nd Season",
+      "cover": "https://images.anime3rb.com/541177/160128.jpg"
+    },
+    {
+      "slug": "yi-ren-zhi-xia-6",
+      "name": "Yi Ren Zhi Xia 6",
+      "cover": "https://images.anime3rb.com/451215/151431.jpg"
+    },
+    {
+      "slug": "yofukashi-no-uta-season-2",
+      "name": "Yofukashi no Uta Season 2",
+      "cover": "https://images.anime3rb.com/391979/148453.jpg"
+    },
+    {
+      "slug": "yomi-no-tsugai",
+      "name": "Yomi no Tsugai",
+      "cover": "https://images.anime3rb.com/471612/156397.jpg"
+    },
+    {
+      "slug": "youjo-senki-ii",
+      "name": "Youjo Senki II",
+      "cover": "https://images.anime3rb.com/507079/158371.jpg"
+    },
+    {
+      "slug": "youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-4th-season-2-nensei-hen-1-gakki",
+      "name": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 Gakki",
+      "cover": "https://images.anime3rb.com/471424/153626.jpg"
+    },
+    {
+      "slug": "your-forma",
+      "name": "Your Forma",
+      "cover": "https://images.anime3rb.com/322572/168630d9c36679.jpg"
+    },
+    {
+      "slug": "yowaki-max-reijou-nanoni-ratsuwan-konyakusha-sama-no-kake-ni-notte-shimatta",
+      "name": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+      "cover": "https://images.anime3rb.com/544294/159886.jpg"
+    },
+    {
+      "slug": "yowayowa-sensei",
+      "name": "Yowayowa Sensei",
+      "cover": "https://images.anime3rb.com/519130/155774.jpg"
+    },
+    {
+      "slug": "yozakura-san-chi-no-daisakusen",
+      "name": "Yozakura-san Chi no Daisakusen",
+      "cover": "https://images.anime3rb.com/531223/143715.jpg"
+    },
+    {
+      "slug": "yozakura-san-chi-no-daisakusen-2nd-season",
+      "name": "Yozakura-san Chi no Daisakusen 2nd Season",
+      "cover": "https://images.anime3rb.com/532096/155783.jpg"
+    },
+    {
+      "slug": "yozakura-san-chi-no-daisakusen-2nd-season-part-2",
+      "name": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+      "cover": "https://images.anime3rb.com/547106/160135.jpg"
+    },
+    {
+      "slug": "yugioh-go-rush",
+      "name": "Yu☆Gi☆Oh! Go Rush!!",
+      "cover": "https://images.anime3rb.com/460442/140394.jpg"
+    },
+    {
+      "slug": "yumemiru-danshi-wa-genjitsushugisha",
+      "name": "Yumemiru Danshi wa Genjitsushugisha",
+      "cover": "https://images.anime3rb.com/508981/134810.jpg"
+    },
+    {
+      "slug": "yuru-camp-season-3",
+      "name": "Yuru Camp△ Season 3",
+      "cover": "https://images.anime3rb.com/511820/142710.jpg"
+    },
+    {
+      "slug": "yuru-camp-season-3-specials",
+      "name": "Yuru Camp△ Season 3 Specials",
+      "cover": "https://images.anime3rb.com/511821/143098.jpg"
+    },
+    {
+      "slug": "yuuki-yuuna-wa-yuusha-de-aru-dai-mankai-no-shou",
+      "name": "Yuuki Yuuna wa Yuusha de Aru: Dai Mankai no Shou",
+      "cover": "https://images.anime3rb.com/320296/1685f0185b4d4a.jpg"
+    },
+    {
+      "slug": "yuusha-kei-ni-shosu-choubatsu-yuusha-9004-tai-keimu-kiroku",
+      "name": "Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
+      "cover": "https://images.anime3rb.com/449755/151911.jpg"
+    },
+    {
+      "slug": "yuusha-no-kuzu",
+      "name": "Yuusha no Kuzu",
+      "cover": "https://images.anime3rb.com/450349/154043.jpg"
+    },
+    {
+      "slug": "yuusha-party-ni-kawaii-ko-ga-ita-node-kokuhaku-shitemita",
+      "name": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita.",
+      "cover": "https://images.anime3rb.com/451216/152828.jpg"
+    },
+    {
+      "slug": "yuusha-party-wo-oidasareta-kiyoubinbou",
+      "name": "Yuusha Party wo Oidasareta Kiyoubinbou",
+      "cover": "https://images.anime3rb.com/449997/153135.jpg"
+    },
+    {
+      "slug": "yuusha-party-wo-tsuihou-sareta-shiromadoushi-s-rank-boukensha-ni-hirowareru-kono-shiromadoushi-ga-kikakugai-sugiru",
+      "name": "Yuusha Party wo Tsuihou sareta Shiromadoushi, S-Rank Boukensha ni Hirowareru: Kono Shiromadoushi ga Kikakugai Sugiru",
+      "cover": "https://images.anime3rb.com/386134/149889.jpg"
+    },
+    {
+      "slug": "zatsu-tabi-thats-journey",
+      "name": "Zatsu Tabi: That's Journey",
+      "cover": "https://images.anime3rb.com/317721/1685a09d1d28ee.jpg"
+    },
+    {
+      "slug": "zi-jin-yu-miao-fang",
+      "name": "Zi Jin: Yu Miao Fang",
+      "cover": "https://images.anime3rb.com/546183/149658.jpg"
+    },
+    {
+      "slug": "zombie-sagashitemasu",
+      "name": "#Zombie Sagashitemasu",
+      "cover": "https://images.anime3rb.com/543356/160025.jpg"
+    },
+    {
+      "slug": "zombieland-saga-movie-yumeginga-paradise",
+      "name": "Zombieland Saga Movie: Yumeginga Paradise",
+      "cover": "https://images.anime3rb.com/501114/151187.jpg"
+    },
+    {
+      "slug": "zutaboro-reijou-wa-ane-no-moto-konyakusha-ni-dekiai-sareru",
+      "name": "Zutaboro Reijou wa Ane no Moto Konyakusha ni Dekiai sareru",
+      "cover": "https://images.anime3rb.com/385600/151667.jpg"
+    }
+  ]
 }
